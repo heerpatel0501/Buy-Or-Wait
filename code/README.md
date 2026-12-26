@@ -4,43 +4,37 @@ This directory contains the AI-powered financial agent to solve the "Buy or Wait
 
 ## Architecture: Hybrid AI + Deterministic Financial Engine
 
-This solution implements a rigorous, security-first pipeline to guarantee deterministic financial safety.
+1. **Authentication & Authorization (`code/auth.py`, `code/security.py`):** Argon2id password verification against hashed user records and explicit IDOR ownership checks.
+2. **Data Loading (`code/data_loader.py`):** Strict `user_id` scoping that includes both request-level and user-level messages/images.
+3. **AI Extraction Layer (`code/llm.py`):** Uses `gemini-2.5-flash` strictly to extract structured facts (`ExtractedFact`) from untrusted messages (English/Indonesian) and images. Retries transient errors, caches to `.llm_cache.json`, and tracks real token usage in `token_usage.json`.
+4. **Conflict Resolver (`code/resolver.py`):** Applies problem-statement precedence rules and normalizes legacy/LLM fact types (`amendment`, `modify_amount`, `delay`, `cancellation`, `end_income`, `add_income`, `percentage_change`, `settlement`, etc.).
+5. **Financial State Layer (`code/state.py`):** Reconstructs recurring expenses by category (no rotating-description double-counting), detects ended/seasonal/gig income streams, projects confirmed future salary forward, preserves pending debits dated `<= request_date`, ignores pending credits, and converts foreign currencies per event using exact dated rates.
+6. **Simulator, Solver, Optimizer & Verifier:** Pure `Decimal` 90-day daily simulation, exact integer-cent binary search, `max_installment_months` enforcement, strict 6-priority ranking, and fail-closed verification with human-readable explanations (`code/explanation.py`).
 
-1. **Authentication & Authorization:** The frontend requires login and explicit IDOR checks to ensure users can strictly access only their own financial resources.
-2. **Evidence Filtering:** Only directly relevant messages and images are passed to the AI.
-3. **AI Layer (Facts ONLY):** Uses `gemini-1.5-flash` strictly to extract structured facts (`ExtractedFact`) from raw text/images. The LLM does **no** arithmetic and makes **no** financial decisions. LLM responses are cached to disk to save API quotas.
-4. **Conflict Resolver:** Applies strict precedence rules (e.g., cancellations override new requests) to merge AI facts with database records.
-5. **Financial State:** Reconstructs the 90-day base case (recurring income/expenses) independent of the user's specific request.
-6. **Simulator & Solver:** A pure mathematical engine that safely evaluates affordability bounds across all possible payment plans without risking LLM hallucinations.
-7. **Verifier:** A fail-closed mechanism that double-checks all constraints before committing a decision.
-
-## Requirements
-
-The solution requires Python 3.9+.
+## Setup
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Setup
-
-Set your Gemini API key in a `.env` file at the root of the project:
+Create `.env` in the repository root (copy from `.env.example`):
 ```bash
 GEMINI_API_KEY=your_api_key_here
 ```
-The application relies strictly on the `.env` file to prevent frontend key leaks.
+
+## Running Batch Evaluation
+
+```bash
+python main.py                  # Full dataset (uses Gemini for messages/images)
+python main.py --no-llm         # Deterministic engine only (no API calls)
+python main.py --samples --no-llm --output sample_pred.csv
+python code/main.py             # Equivalent wrapper
+```
 
 ## Running the Web UI
 
-To launch the secure web interface:
 ```bash
 streamlit run code/app.py
 ```
-This will open a dashboard where you must authenticate (use password `password123`). The UI is wired directly to the deterministic backend pipeline.
 
-## Running the Evaluation (Batch)
-
-To run the agent on the full dataset and generate `output.csv` securely:
-```bash
-python main.py
-```
+Default seeded accounts (`user_01`, `user_26`) use the password from `SAFEPAY_DEMO_PASSWORD` (defaults to `SafePay2026!` hashed with Argon2id).

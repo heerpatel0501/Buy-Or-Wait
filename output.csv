@@ -1,251 +1,251 @@
 request_id,amount_safe_to_pay,affordability_status,recommended_payment_method,payment_plan,earliest_date_for_full_payment,spending_changes_needed,decision_explanation
-request_26,15656000,affordable_now,full_payment,2025-08-03:15656000,2025-08-03,none,Deterministic calculation selected full_payment.
-request_27,6670,affordable_now,full_payment,2026-07-05:6670,2026-07-05,none,Deterministic calculation selected full_payment.
-request_28,369.6,affordable_later,wait,2024-08-13:1302.4,2024-08-13,none,Deterministic calculation selected wait.
-request_29,51524,affordable_now,full_payment,2025-11-04:51524,2025-11-04,none,Deterministic calculation selected full_payment.
-request_30,685.52,affordable_with_plan,installments,2026-04-06:268.74|2026-05-06:268.74|2026-06-05:268.74,,stop:event_2694|reduce_to:event_2731:28.0,Deterministic calculation selected installments.
-request_31,10667244.34,affordable_later,wait,2024-09-14:18164000,2024-09-14,none,Deterministic calculation selected wait.
-request_32,17511.22,not_affordable,not_recommended,none,2025-04-18,none,Deterministic calculation selected not_recommended.
-request_33,51617.8,affordable_later,wait,2026-03-15:118000,2026-03-15,none,Deterministic calculation selected wait.
-request_34,129400,affordable_now,full_payment,2024-12-04:129400,2024-12-04,none,Deterministic calculation selected full_payment.
-request_35,21527.04,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_36,577.28,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_37,5543780.08,not_affordable,not_recommended,none,2024-05-18,none,Deterministic calculation selected not_recommended.
-request_38,283.69,affordable_later,wait,2025-09-13:971.3,2025-09-13,none,Deterministic calculation selected wait.
-request_39,153228.78,affordable_later,wait,2026-04-14:208600,2026-04-14,none,Deterministic calculation selected wait.
-request_40,609.8,affordable_later,wait,2024-08-13:1290.3,2024-08-13,none,Deterministic calculation selected wait.
-request_41,9289841.94,affordable_later,wait,2025-11-14:38760000,2025-11-14,none,Deterministic calculation selected wait.
-request_42,52100,affordable_now,full_payment,2026-01-05:52100,2026-01-05,none,Deterministic calculation selected full_payment.
-request_43,12739500,affordable_later,wait,2024-11-12:43339000,2024-11-12,none,Deterministic calculation selected wait.
-request_44,33190.12,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_45,5206605,affordable_later,wait,2026-09-13:21983000,2026-09-13,none,Deterministic calculation selected wait.
-request_46,27928.94,affordable_with_plan,partial_payment,2024-12-03:27928.94|2024-12-15:21521.06,2024-12-15,none,Deterministic calculation selected partial_payment.
-request_47,38114000,affordable_now,full_payment,2025-05-05:38114000,2025-05-05,none,Deterministic calculation selected full_payment.
-request_48,45700,affordable_now,full_payment,2026-07-25:45700,2026-07-25,none,Deterministic calculation selected full_payment.
-request_49,10260400.3,affordable_with_plan,installments,2024-03-18:11902106.67|2024-04-18:11902106.67|2024-05-19:11902106.67,2024-05-18,none,Deterministic calculation selected installments.
-request_50,43900,affordable_now,full_payment,2025-08-06:43900,2025-08-06,none,Deterministic calculation selected full_payment.
-request_51,2191000,affordable_now,full_payment,2026-01-03:2191000,2026-01-03,none,Deterministic calculation selected full_payment.
-request_52,21039.02,affordable_later,wait,2024-06-14:28870,2024-06-14,none,Deterministic calculation selected wait.
-request_53,883.42,affordable_with_plan,installments,2025-11-21:589.06|2025-12-19:589.06|2026-01-16:589.06,2026-01-13,none,Deterministic calculation selected installments.
-request_54,5314.38,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_55,152330.74,affordable_with_plan,installments,2026-06-11:75781.33|2026-07-12:75781.33|2026-08-12:75781.33,2026-07-14,none,Deterministic calculation selected installments.
-request_56,683.5,affordable_with_plan,partial_payment,2025-02-03:683.5|2025-02-14:198.06,2025-02-14,none,Deterministic calculation selected partial_payment.
-request_57,9333.22,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_58,16226000,affordable_now,full_payment,2024-12-07:16226000,2024-12-07,none,Deterministic calculation selected full_payment.
-request_59,140600,affordable_with_plan,installments,2025-05-07:48741.33|2025-06-04:48741.33|2025-07-02:48741.33,2025-05-04,none,Deterministic calculation selected installments.
-request_60,185.92,affordable_later,wait,2026-02-13:199.89,2026-02-13,none,Deterministic calculation selected wait.
-request_61,29062,affordable_with_plan,installments,2024-03-17:10074.83|2024-04-17:10074.83|2024-05-18:10074.83,2024-03-03,none,Deterministic calculation selected installments.
-request_62,404.22,affordable_now,full_payment,2025-08-05:404.23,2025-08-05,none,Deterministic calculation selected full_payment.
-request_63,56546.58,affordable_with_plan,partial_payment,2026-07-07:56546.58|2026-09-13:287353.42,2026-09-13,none,Deterministic calculation selected partial_payment.
-request_64,51103.18,not_affordable,not_recommended,none,2024-08-13,none,Deterministic calculation selected not_recommended.
-request_65,8106.14,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_66,22200,affordable_now,full_payment,2026-04-03:22200,2026-04-03,none,Deterministic calculation selected full_payment.
-request_67,373.7,affordable_later,wait,2024-09-14:2094,2024-09-14,none,Deterministic calculation selected wait.
-request_68,1289.96,not_affordable,not_recommended,none,2025-04-15,none,Deterministic calculation selected not_recommended.
-request_69,529.1,affordable_now,full_payment,2026-01-04:529.1,2026-01-04,none,Deterministic calculation selected full_payment.
-request_70,60782.72,not_affordable,not_recommended,none,2025-02-16,none,Deterministic calculation selected not_recommended.
-request_71,0,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_72,11330,affordable_now,full_payment,2026-07-05:11330,2026-07-05,none,Deterministic calculation selected full_payment.
-request_73,71400,affordable_now,full_payment,2023-01-20:71400,2023-01-20,none,Deterministic calculation selected full_payment.
-request_74,5010,affordable_now,full_payment,2025-08-04:5010,2025-08-04,none,Deterministic calculation selected full_payment.
-request_75,28270,affordable_with_plan,installments,2026-04-09:9800.27|2026-05-09:9800.27|2026-06-08:9800.27,2026-04-06,none,Deterministic calculation selected installments.
-request_76,0,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_77,60700,affordable_now,full_payment,2025-11-05:60700,2025-11-05,none,Deterministic calculation selected full_payment.
-request_78,19260.28,not_affordable,not_recommended,none,2025-12-17,none,Deterministic calculation selected not_recommended.
-request_79,790.6,affordable_with_plan,partial_payment,2024-09-04:790.6|2024-10-14:1361,2024-10-14,none,Deterministic calculation selected partial_payment.
-request_80,147480,not_affordable,not_recommended,none,2025-04-15,none,Deterministic calculation selected not_recommended.
-request_81,2076,affordable_now,full_payment,2026-07-03:2076,2026-07-03,none,Deterministic calculation selected full_payment.
-request_82,513.62,not_affordable,not_recommended,none,2025-02-16,none,Deterministic calculation selected not_recommended.
-request_83,4294.14,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_84,34375.68,affordable_later,wait,2026-06-13:95400,2026-06-13,none,Deterministic calculation selected wait.
-request_85,0,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_86,46300,affordable_now,full_payment,2025-08-03:46300,2025-08-03,none,Deterministic calculation selected full_payment.
-request_87,0,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_88,11959.78,affordable_with_plan,installments,2024-06-14:9045.23|2024-07-15:9045.23|2024-08-15:9045.23,2024-06-14,none,Deterministic calculation selected installments.
-request_89,9120777.44,affordable_with_plan,installments,2025-11-18:4768746.67|2025-12-16:4768746.67|2026-01-13:4768746.67,2025-11-14,none,Deterministic calculation selected installments.
-request_90,2560,affordable_now,full_payment,2026-07-06:2560,2026-07-06,none,Deterministic calculation selected full_payment.
-request_91,1379.7,affordable_later,wait,2024-11-13:1927.2,2024-11-13,none,Deterministic calculation selected wait.
-request_92,34034,affordable_now,full_payment,2025-02-05:34034,2025-02-05,none,Deterministic calculation selected full_payment.
-request_93,1729.2,affordable_now,full_payment,2026-04-07:1729.2,2026-04-07,none,Deterministic calculation selected full_payment.
-request_94,572,affordable_now,full_payment,2024-12-04:572,2024-12-04,none,Deterministic calculation selected full_payment.
-request_95,36649.48,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_96,79700.42,affordable_with_plan,installments,2026-01-10:31269.33|2026-02-09:31269.33|2026-03-11:31269.33,2026-01-14,none,Deterministic calculation selected installments.
-request_97,3037.5,affordable_with_plan,installments,2024-03-19:8145.28|2024-04-19:8145.28|2024-05-20:8145.28,2024-03-15,none,Deterministic calculation selected installments.
-request_98,10060.92,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_99,18062,affordable_now,full_payment,2026-07-04:18062,2026-07-04,none,Deterministic calculation selected full_payment.
-request_100,28632.96,affordable_with_plan,installments,2024-06-13:12866.19|2024-07-14:12866.19|2024-08-14:12866.19,2024-06-14,none,Deterministic calculation selected installments.
-request_101,143500,affordable_now,full_payment,2025-11-03:143500,2025-11-03,none,Deterministic calculation selected full_payment.
-request_102,1716,affordable_with_plan,installments,2026-04-05:594.88|2026-05-05:594.88|2026-06-04:594.88,2026-04-05,none,Deterministic calculation selected installments.
-request_103,23584.04,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_104,17204,affordable_now,full_payment,2025-02-04:17204,2025-02-04,none,Deterministic calculation selected full_payment.
-request_105,39822.32,not_affordable,not_recommended,none,2026-08-13,none,Deterministic calculation selected not_recommended.
-request_106,389.3,not_affordable,not_recommended,none,2025-02-16,none,Deterministic calculation selected not_recommended.
-request_107,0,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_108,1832,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_109,617.86,affordable_with_plan,installments,2024-03-18:645.98|2024-04-18:645.98|2024-05-19:645.98,2024-03-15,none,Deterministic calculation selected installments.
-request_110,20899.02,affordable_with_plan,installments,2025-08-06:7748.69|2025-09-03:7748.69|2025-10-01:7748.69,,stop:event_10197|stop:event_10198|reduce_to:event_10199:193.6,Deterministic calculation selected installments.
-request_111,16625000,affordable_now,full_payment,2026-04-03:16625000,2026-04-03,none,Deterministic calculation selected full_payment.
-request_112,271.7,affordable_now,full_payment,2024-06-05:271.7,2024-06-05,none,Deterministic calculation selected full_payment.
-request_113,9039.01,not_affordable,not_recommended,none,2026-11-13,none,Deterministic calculation selected not_recommended.
-request_114,36966.87,not_affordable,not_recommended,none,2026-03-15,none,Deterministic calculation selected not_recommended.
-request_115,16712.7,affordable_later,wait,2024-11-13:80500,2024-11-13,none,Deterministic calculation selected wait.
-request_116,10284.45,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_117,880,affordable_now,full_payment,2026-07-05:880,2026-07-05,none,Deterministic calculation selected full_payment.
-request_118,403.62,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_119,46250.04,not_affordable,not_recommended,none,2025-07-20,none,Deterministic calculation selected not_recommended.
-request_120,7714000,affordable_now,full_payment,2026-04-06:7714000,2026-04-06,none,Deterministic calculation selected full_payment.
-request_121,633.6,affordable_now,full_payment,2024-03-03:633.6,2024-03-03,none,Deterministic calculation selected full_payment.
-request_122,20558000,affordable_with_plan,installments,2025-08-05:7126773.33|2025-09-02:7126773.33|2025-09-30:7126773.33,2025-08-05,none,Deterministic calculation selected installments.
-request_123,4076000,affordable_now,full_payment,2026-01-07:4076000,2026-01-07,none,Deterministic calculation selected full_payment.
-request_124,1708.56,affordable_with_plan,installments,2024-06-11:1076.12|2024-07-12:1076.12|2024-08-12:1076.12,2024-06-14,none,Deterministic calculation selected installments.
-request_125,6468,affordable_now,full_payment,2025-11-06:6468,2025-11-06,none,Deterministic calculation selected full_payment.
-request_126,159600,affordable_now,full_payment,2026-07-03:159600,2026-07-03,none,Deterministic calculation selected full_payment.
-request_127,17409.96,affordable_later,wait,2024-10-12:23980,2024-10-12,none,Deterministic calculation selected wait.
-request_128,25168,affordable_now,full_payment,2025-02-07:25168,2025-02-07,none,Deterministic calculation selected full_payment.
-request_129,110.22,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_130,247.97,not_affordable,not_recommended,none,2025-02-16,none,Deterministic calculation selected not_recommended.
-request_131,1392.22,affordable_with_plan,installments,2025-05-06:643.14|2025-06-03:643.14|2025-07-01:643.14,2025-06-14,none,Deterministic calculation selected installments.
-request_132,376.34,affordable_later,wait,2026-01-14:379.86,2026-01-14,none,Deterministic calculation selected wait.
-request_133,15770000,not_affordable,not_recommended,none,2024-03-07,none,Deterministic calculation selected not_recommended.
-request_134,6847472.46,affordable_later,wait,2025-08-14:21831000,2025-08-14,none,Deterministic calculation selected wait.
-request_135,301.6,not_affordable,not_recommended,none,2026-07-15,none,Deterministic calculation selected full_payment.
-request_136,386.94,affordable_with_plan,partial_payment,2024-06-03:386.94|2024-06-14:173.46,2024-06-14,none,Deterministic calculation selected partial_payment.
-request_137,31337.6,affordable_later,wait,2026-01-13:80100,2026-01-13,none,Deterministic calculation selected wait.
-request_138,925.5,affordable_with_plan,partial_payment,2026-04-07:925.5|2026-04-14:331.44,2026-04-14,none,Deterministic calculation selected partial_payment.
-request_139,1716.58,affordable_with_plan,installments,2024-09-07:802.88|2024-10-08:802.88|2024-11-08:802.88,2024-09-14,none,Deterministic calculation selected installments.
-request_140,5292.66,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_141,16543.88,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_142,1263.6,affordable_now,full_payment,2024-12-05:1263.6,2024-12-05,none,Deterministic calculation selected full_payment.
-request_143,0,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_144,15.04,not_affordable,not_recommended,none,2026-09-16,none,Deterministic calculation selected not_recommended.
-request_145,43358.04,not_affordable,not_recommended,none,2024-05-18,none,Deterministic calculation selected not_recommended.
-request_146,24884.06,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_147,461.56,affordable_with_plan,installments,2026-04-08:391.63|2026-05-08:391.63|2026-06-07:391.63,2026-05-14,none,Deterministic calculation selected installments.
-request_148,8988.3,affordable_with_plan,installments,2024-06-14:7710.56|2024-07-15:7710.56|2024-08-15:7710.56,2024-07-14,none,Deterministic calculation selected installments.
-request_149,22599,affordable_with_plan,installments,2025-11-18:12706.03|2025-12-16:12706.03|2026-01-13:12706.03,2025-11-14,none,Deterministic calculation selected installments.
-request_150,256.34,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_151,26999000,affordable_now,full_payment,2024-09-03:26999000,2024-09-03,none,Deterministic calculation selected full_payment.
-request_152,6612.78,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_153,84.98,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_154,1625.8,affordable_with_plan,installments,2024-12-04:563.61|2025-01-04:563.61|2025-02-04:563.61,2024-12-04,none,Deterministic calculation selected installments.
-request_155,112500,affordable_now,full_payment,2025-05-06:112500,2025-05-06,none,Deterministic calculation selected full_payment.
-request_156,8761.56,affordable_later,wait,2026-06-13:43076,2026-06-13,none,Deterministic calculation selected wait.
-request_157,4955586.22,affordable_later,wait,2024-04-17:23503000,2024-04-17,none,Deterministic calculation selected wait.
-request_158,242600,affordable_with_plan,installments,2025-08-07:84101.33|2025-09-04:84101.33|2025-10-02:84101.33,2025-08-07,none,Deterministic calculation selected installments.
-request_159,13398,affordable_now,full_payment,2026-01-04:13398,2026-01-04,none,Deterministic calculation selected full_payment.
-request_160,569.22,affordable_with_plan,installments,2024-06-13:432.05|2024-07-14:432.05|2024-08-14:432.05,2024-07-14,none,Deterministic calculation selected installments.
-request_161,0,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_162,2023403.56,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_163,1194336.04,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_164,27018000,affordable_with_plan,installments,2025-02-11:9366240|2025-03-11:9366240|2025-04-08:9366240,2025-02-04,none,Deterministic calculation selected installments.
-request_165,80600,affordable_now,full_payment,2026-04-06:80600,2026-04-06,none,Deterministic calculation selected full_payment.
-request_166,2907.6,affordable_with_plan,installments,2024-12-03:1007.97|2025-01-03:1007.97|2025-02-03:1007.97,2024-12-03,none,Deterministic calculation selected installments.
-request_167,43802,affordable_now,full_payment,2025-05-05:43802,2025-05-05,none,Deterministic calculation selected full_payment.
-request_168,38431.58,affordable_with_plan,partial_payment,2026-01-07:38431.58|2026-03-15:10948.42,2026-03-15,none,Deterministic calculation selected partial_payment.
-request_169,41976,affordable_now,full_payment,2024-03-04:41976,2024-03-04,none,Deterministic calculation selected full_payment.
-request_170,35438320.22,affordable_with_plan,installments,2025-08-06:12804480|2025-09-03:12804480|2025-10-01:12804480,2025-08-14,none,Deterministic calculation selected installments.
-request_171,0,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_172,10134.32,affordable_with_plan,partial_payment,2024-06-05:10134.32|2024-06-14:65.68,2024-06-14,none,Deterministic calculation selected partial_payment.
-request_173,72503.68,affordable_with_plan,installments,2025-11-21:39173.33|2025-12-19:39173.33|2026-01-16:39173.33,2025-12-14,none,Deterministic calculation selected installments.
-request_174,1146.2,affordable_with_plan,installments,2026-04-04:397.35|2026-05-04:397.35|2026-06-03:397.35,2026-04-04,none,Deterministic calculation selected installments.
-request_175,2346.3,affordable_now,full_payment,2024-09-06:2346.3,2024-09-06,none,Deterministic calculation selected full_payment.
-request_176,57.9,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_177,1017.6,affordable_now,full_payment,2026-01-05:1017.6,2026-01-05,none,Deterministic calculation selected full_payment.
-request_178,2938.1,affordable_with_plan,installments,2024-12-07:1018.54|2025-01-07:1018.54|2025-02-07:1018.54,2024-12-07,none,Deterministic calculation selected installments.
-request_179,19332199.28,affordable_later,wait,2025-07-14:41648000,2025-07-14,none,Deterministic calculation selected wait.
-request_180,66500,affordable_now,full_payment,2026-07-06:66500,2026-07-06,none,Deterministic calculation selected full_payment.
-request_181,518.66,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_182,65714,affordable_now,full_payment,2025-08-05:65714,2025-08-05,none,Deterministic calculation selected full_payment.
-request_183,7644672.39,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_184,14363.94,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_185,414.1,affordable_later,wait,2026-01-13:1257.3,2026-01-13,none,Deterministic calculation selected wait.
-request_186,0,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_187,29425.42,affordable_later,wait,2024-11-12:187500,2024-11-12,none,Deterministic calculation selected wait.
-request_188,0,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_189,488.4,affordable_now,full_payment,2026-07-04:488.4,2026-07-04,none,Deterministic calculation selected full_payment.
-request_190,382.94,affordable_later,wait,2024-12-15:2557.5,2024-12-15,none,Deterministic calculation selected wait.
-request_191,664.4,affordable_now,full_payment,2025-05-03:664.4,2025-05-03,none,Deterministic calculation selected full_payment.
-request_192,242.24,not_affordable,not_recommended,none,2026-06-13,none,Deterministic calculation selected not_recommended.
-request_193,0,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_194,35016.73,affordable_later,wait,2025-10-13:132800,2025-10-13,none,Deterministic calculation selected wait.
-request_195,971.94,not_affordable,not_recommended,none,2026-03-15,none,Deterministic calculation selected not_recommended.
-request_196,762.3,affordable_now,full_payment,2024-06-03:762.3,2024-06-03,none,Deterministic calculation selected full_payment.
-request_197,0,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_198,185800,affordable_now,full_payment,2026-07-07:185800,2026-07-07,none,Deterministic calculation selected full_payment.
-request_199,23674000,affordable_with_plan,installments,2024-09-07:8206986.67|2024-10-08:8206986.67|2024-11-08:8206986.67,2024-09-04,none,Deterministic calculation selected installments.
-request_200,21717000,affordable_now,full_payment,2025-02-06:21717000,2025-02-06,none,Deterministic calculation selected full_payment.
-request_201,23997000,affordable_now,full_payment,2026-04-03:23997000,2026-04-03,none,Deterministic calculation selected full_payment.
-request_202,123900,affordable_now,full_payment,2024-12-05:123900,2024-12-05,none,Deterministic calculation selected full_payment.
-request_203,1442.1,affordable_with_plan,installments,2025-05-10:499.93|2025-06-07:499.93|2025-07-05:499.93,2025-05-07,none,Deterministic calculation selected installments.
-request_204,588.74,affordable_now,full_payment,2026-01-04:588.74,2026-01-04,none,Deterministic calculation selected full_payment.
-request_205,10621000,affordable_now,full_payment,2024-03-06:10621000,2024-03-06,none,Deterministic calculation selected full_payment.
-request_206,1404.7,affordable_with_plan,installments,2025-08-03:486.96|2025-08-31:486.96|2025-09-28:486.96,2025-08-03,none,Deterministic calculation selected installments.
-request_207,7873.02,affordable_later,wait,2026-07-15:11830,2026-07-15,none,Deterministic calculation selected wait.
-request_208,2689842.26,affordable_later,wait,2024-06-14:4413000,2024-06-14,none,Deterministic calculation selected wait.
-request_209,1468.02,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_210,1007.32,affordable_with_plan,partial_payment,2026-04-06:1007.32|2026-04-14:352.7,2026-04-14,none,Deterministic calculation selected partial_payment.
-request_211,704.37,affordable_later,wait,2024-09-14:1788.6,2024-09-14,none,Deterministic calculation selected wait.
-request_212,5300119.02,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_213,3362.4,affordable_with_plan,installments,2026-01-21:1165.63|2026-02-20:1165.63|2026-03-22:1165.63,2026-01-07,none,Deterministic calculation selected installments.
-request_214,30719.38,affordable_with_plan,partial_payment,2024-12-04:30719.38|2024-12-16:39030.62,2024-12-16,none,Deterministic calculation selected partial_payment.
-request_215,29986,affordable_with_plan,installments,2025-05-09:10395.15|2025-06-06:10395.15|2025-07-04:10395.15,2025-05-06,none,Deterministic calculation selected installments.
-request_216,442.06,affordable_later,wait,2026-09-13:3332.4,,stop:event_19898|reduce_to:event_19935:44.0,Deterministic calculation selected wait.
-request_217,18179.46,affordable_with_plan,installments,2024-03-19:12889.07|2024-04-19:12889.07|2024-05-20:12889.07,2024-03-15,none,Deterministic calculation selected installments.
-request_218,32215260.12,affordable_with_plan,installments,2025-08-07:21195893.33|2025-09-04:21195893.33|2025-10-02:21195893.33,2025-08-14,none,Deterministic calculation selected installments.
-request_219,1294.1,affordable_with_plan,installments,2026-04-07:580.01|2026-05-07:580.01|2026-06-06:580.01,2026-05-14,none,Deterministic calculation selected installments.
-request_220,268.88,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_221,109800,affordable_now,full_payment,2025-11-03:109800,2025-11-03,none,Deterministic calculation selected full_payment.
-request_222,34078,affordable_now,full_payment,2026-01-05:34078,2026-01-05,none,Deterministic calculation selected full_payment.
-request_223,898.7,affordable_now,full_payment,2024-09-07:898.7,2024-09-07,none,Deterministic calculation selected full_payment.
-request_224,10327000,affordable_with_plan,installments,2025-02-04:5370040|2025-03-04:5370040,2025-02-04,none,Deterministic calculation selected installments.
-request_225,12479575.82,affordable_with_plan,installments,2026-07-20:7647120|2026-08-19:7647120|2026-09-18:7647120,2026-08-14,none,Deterministic calculation selected installments.
-request_226,157000,affordable_now,full_payment,2024-12-03:157000,2024-12-03,none,Deterministic calculation selected full_payment.
-request_227,17513.22,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_228,5327856.39,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_229,489.78,affordable_with_plan,installments,2024-03-18:529.29|2024-04-18:529.29|2024-05-19:529.29,2024-05-18,stop:event_21032,Deterministic calculation selected installments.
-request_230,3537.6,affordable_now,full_payment,2025-08-06:3537.6,2025-08-06,none,Deterministic calculation selected full_payment.
-request_231,35706,affordable_with_plan,installments,2026-01-06:12378.08|2026-02-05:12378.08|2026-03-07:12378.08,2026-01-03,none,Deterministic calculation selected installments.
-request_232,973.58,affordable_later,wait,2024-08-13:1970.1,2024-08-13,none,Deterministic calculation selected wait.
-request_233,0,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_234,287.48,affordable_later,wait,2026-09-13:1213.3,2026-09-13,none,Deterministic calculation selected wait.
-request_235,967.2,affordable_now,full_payment,2024-09-06:967.2,2024-09-06,none,Deterministic calculation selected full_payment.
-request_236,6569494.68,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_237,23826000,affordable_now,full_payment,2026-04-05:23826000,2026-04-05,none,Deterministic calculation selected full_payment.
-request_238,663.6,affordable_with_plan,installments,2024-12-07:230.05|2025-01-07:230.05|2025-02-07:230.05,2024-12-07,none,Deterministic calculation selected installments.
-request_239,642,affordable_now,full_payment,2025-05-04:642,2025-05-04,none,Deterministic calculation selected full_payment.
-request_240,28100.52,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_241,21052000,affordable_with_plan,installments,2024-03-17:7298026.67|2024-04-17:7298026.67|2024-05-18:7298026.67,2024-03-03,none,Deterministic calculation selected installments.
-request_242,0,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_243,17468,affordable_now,full_payment,2026-07-07:17468,2026-07-07,none,Deterministic calculation selected full_payment.
-request_244,49918,affordable_now,full_payment,2024-06-04:49918,2024-06-04,none,Deterministic calculation selected full_payment.
-request_245,47938.16,affordable_later,wait,2026-01-13:128500,2026-01-13,none,Deterministic calculation selected wait.
-request_246,64086,affordable_with_plan,installments,2026-04-03:22216.48|2026-05-03:22216.48|2026-06-02:22216.48,2026-04-03,none,Deterministic calculation selected installments.
-request_247,1059.3,affordable_now,full_payment,2024-09-05:1059.3,2024-09-05,none,Deterministic calculation selected full_payment.
-request_248,723.7,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_249,154,affordable_later,wait,2026-03-15:643.2,2026-03-15,none,Deterministic calculation selected wait.
-request_250,17705.54,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_251,1513.6,not_affordable,not_recommended,none,2025-05-03,none,Deterministic calculation selected not_recommended.
-request_252,7392920.52,affordable_later,wait,2026-08-14:28082000,2026-08-14,none,Deterministic calculation selected wait.
-request_253,1213.4,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_254,943.92,affordable_later,wait,2025-09-13:3535.2,2025-09-13,none,Deterministic calculation selected wait.
-request_255,3345000,affordable_now,full_payment,2026-04-06:3345000,2026-04-06,none,Deterministic calculation selected full_payment.
-request_256,171513.32,affordable_with_plan,installments,2024-06-10:75816|2024-07-11:75816|2024-08-11:75816,2024-07-14,none,Deterministic calculation selected installments.
-request_257,617.3,affordable_later,wait,2025-11-14:1352.4,2025-11-14,none,Deterministic calculation selected wait.
-request_258,1113.6,affordable_now,full_payment,2026-01-07:1113.6,2026-01-07,none,Deterministic calculation selected full_payment.
-request_259,500.48,affordable_later,wait,2024-11-13:935,2024-11-13,none,Deterministic calculation selected wait.
-request_260,9549147.52,affordable_with_plan,partial_payment,2025-02-06:9549147.52|2025-04-15:42529852.48,2025-04-15,none,Deterministic calculation selected partial_payment.
-request_261,1830.4,affordable_now,full_payment,2026-07-03:1830.4,2026-07-03,none,Deterministic calculation selected full_payment.
-request_262,9236000,affordable_now,full_payment,2024-12-05:9236000,2024-12-05,none,Deterministic calculation selected full_payment.
-request_263,6990.88,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_264,37957.45,affordable_later,wait,2026-05-14:111300,2026-05-14,none,Deterministic calculation selected wait.
-request_265,45970,affordable_now,full_payment,2024-03-06:45970,2024-03-06,none,Deterministic calculation selected full_payment.
-request_266,935,affordable_with_plan,installments,2025-08-03:324.13|2025-08-31:324.13|2025-09-28:324.13,2025-08-03,none,Deterministic calculation selected installments.
-request_267,244.26,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_268,1134.52,affordable_with_plan,installments,2024-06-14:841.22|2024-07-15:841.22|2024-08-15:841.22,2024-07-14,none,Deterministic calculation selected installments.
-request_269,0,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_270,157.6,not_affordable,not_recommended,none,2026-08-14,none,Deterministic calculation selected not_recommended.
-request_271,7440.84,not_affordable,not_recommended,none,,none,Deterministic calculation selected not_recommended.
-request_272,6678816.68,affordable_with_plan,installments,2025-02-12:4709466.67|2025-03-12:4709466.67|2025-04-09:4709466.67,2025-03-16,none,Deterministic calculation selected installments.
-request_273,10838406.06,affordable_with_plan,partial_payment,2026-04-07:10838406.06|2026-04-14:5022593.94,2026-04-14,none,Deterministic calculation selected partial_payment.
-request_274,1932.08,not_affordable,not_recommended,none,2025-02-16,none,Deterministic calculation selected not_recommended.
-request_275,15884000,affordable_now,full_payment,2025-05-06:15884000,2025-05-06,none,Deterministic calculation selected full_payment.
+request_26,15656000,affordable_now,full_payment,2025-08-03:15656000,2025-08-03,none,"Pay IDR 15,656,000 today. This keeps your balance at or above IDR 69,675,533.71 (minimum required: IDR 24,768,300) over the next 90 days."
+request_27,6670,affordable_now,full_payment,2026-07-05:6670,2026-07-05,none,"Pay ZAR 6,670 today. This keeps your balance at or above ZAR 20,814.51 (minimum required: ZAR 20,500) over the next 90 days."
+request_28,0,not_affordable,not_recommended,none,,none,"Do not make this EUR 1,302.40 payment by 2024-08-15. None of the available options keeps your EUR 1,100 minimum balance protected over the next 90 days."
+request_29,1855.43,not_affordable,not_recommended,none,,none,"Do not proceed with the ZAR 51,524 request by 2025-11-23. Although ZAR 1,855.43 is safe today, no eligible plan completes the full amount while protecting the ZAR 28,300 minimum over 90 days."
+request_30,775.2,affordable_with_plan,installments,2026-04-06:268.74|2026-05-06:268.74|2026-06-05:268.74,2026-04-06,none,Use 3 installments of USD 268.74 starting 2026-04-06 (total USD 806.22). This matches your preferred payment methods and keeps your USD 900 minimum protected.
+request_31,2700039.54,affordable_later,wait,2024-11-15:18164000,2024-11-15,none,"Wait until 2024-11-15, then pay IDR 18,164,000 in full. Only IDR 2,700,039.54 is safe today, and paying sooner would dip below your IDR 16,588,900 minimum balance."
+request_32,13339.36,not_affordable,not_recommended,none,,none,"Do not proceed with the ZAR 40,018 request by 2025-04-15. Although ZAR 13,339.36 is safe today, no eligible plan completes the full amount while protecting the ZAR 35,700 minimum over 90 days."
+request_33,30731.19,not_affordable,not_recommended,none,,none,"Do not proceed with the INR 118,000 request by 2026-03-15. Although INR 30,731.19 is safe today, no eligible plan completes the full amount while protecting the INR 102,100 minimum over 90 days."
+request_34,129400,affordable_now,full_payment,2024-12-04:129400,2024-12-04,none,"Pay INR 129,400 today. This keeps your balance at or above INR 397,682.35 (minimum required: INR 138,500) over the next 90 days."
+request_35,22868.82,affordable_later,wait,2026-01-15:212000,2026-01-15,none,"Wait until 2026-01-15, then pay INR 212,000 in full. Only INR 22,868.82 is safe today, and paying sooner would dip below your INR 106,400 minimum balance."
+request_36,588.71,not_affordable,not_recommended,none,,none,"Do not proceed with the USD 3,954 request by 2026-09-15. Although USD 588.71 is safe today, no eligible plan completes the full amount while protecting the USD 2,400 minimum over 90 days."
+request_37,0,not_affordable,not_recommended,none,,none,"Do not make this IDR 14,649,000 payment by 2024-05-15. None of the available options keeps your IDR 17,056,200 minimum balance protected over the next 90 days."
+request_38,171.65,affordable_later,wait,2025-10-15:971.3,2025-10-15,none,"Wait until 2025-10-15, then pay EUR 971.30 in full. Only EUR 171.65 is safe today, and paying sooner would dip below your EUR 400 minimum balance."
+request_39,57446.05,affordable_later,wait,2026-06-15:208600,2026-06-15,none,"Wait until 2026-06-15, then pay INR 208,600 in full. Only INR 57,446.05 is safe today, and paying sooner would dip below your INR 213,400 minimum balance."
+request_40,355.74,not_affordable,not_recommended,none,,none,"Do not proceed with the EUR 1,290.30 request by 2024-08-15. Although EUR 355.74 is safe today, no eligible plan completes the full amount while protecting the EUR 1,500 minimum over 90 days."
+request_41,8655904.32,affordable_later,wait,2026-01-15:38760000,2026-01-15,none,"Wait until 2026-01-15, then pay IDR 38,760,000 in full. Only IDR 8,655,904.32 is safe today, and paying sooner would dip below your IDR 25,366,600 minimum balance."
+request_42,28864.8,affordable_with_plan,full_payment,2026-01-05:52100,,reduce_to:event_3956:2695,"After you reduce Family dinner (event_3956) to INR 2,695, pay INR 52,100 today. Without optional spending changes only INR 28,864.80 is safe today, but this plan keeps the INR 113,100 minimum protected over 90 days."
+request_43,8273626.88,affordable_later,wait,2024-11-15:43339000,2024-11-15,none,"Wait until 2024-11-15, then pay IDR 43,339,000 in full. Only IDR 8,273,626.88 is safe today, and paying sooner would dip below your IDR 21,398,000 minimum balance."
+request_44,38264.2,affordable_later,wait,2025-04-15:95800,2025-04-15,none,"Wait until 2025-04-15, then pay INR 95,800 in full. Only INR 38,264.20 is safe today, and paying sooner would dip below your INR 82,900 minimum balance."
+request_45,3361778.45,affordable_later,wait,2026-09-15:21983000,2026-09-15,none,"Wait until 2026-09-15, then pay IDR 21,983,000 in full. Only IDR 3,361,778.45 is safe today, and paying sooner would dip below your IDR 11,149,800 minimum balance."
+request_46,35318.22,affordable_with_plan,partial_payment,2024-12-03:35318.22|2024-12-15:14131.78,2024-12-15,none,"Pay INR 35,318.22 today and the remaining INR 14,131.78 on 2024-12-15. This completes the full INR 49,450 request by 2025-01-09 while keeping at least INR 84,000 available."
+request_47,1221224.85,not_affordable,not_recommended,none,,none,"Do not proceed with the IDR 38,114,000 request by 2025-06-19. Although IDR 1,221,224.85 is safe today, no eligible plan completes the full amount while protecting the IDR 30,049,000 minimum over 90 days."
+request_48,45700,affordable_now,full_payment,2026-07-25:45700,2026-07-25,none,"Pay INR 45,700 today. This keeps your balance at or above INR 76,883.19 (minimum required: INR 71,300) over the next 90 days."
+request_49,12655596.66,affordable_with_plan,installments,2024-03-18:11902106.67|2024-04-18:11902106.67|2024-05-19:11902106.67,2024-05-15,reduce_to:event_4569:368600,"After you reduce Community fitness plan (event_4569) to IDR 368,600, use 3 installments of IDR 11,902,106.67 starting 2024-03-18 (total IDR 35,706,320.01). Only IDR 12,655,596.66 is safe upfront today, and this plan protects your IDR 20,275,700 minimum."
+request_50,43900,affordable_now,full_payment,2025-08-06:43900,2025-08-06,none,"Pay INR 43,900 today. This keeps your balance at or above INR 154,783.07 (minimum required: INR 99,700) over the next 90 days."
+request_51,2169453.42,not_affordable,not_recommended,none,,none,"Do not proceed with the IDR 2,191,000 request by 2026-02-28. Although IDR 2,169,453.42 is safe today, no eligible plan completes the full amount while protecting the IDR 7,811,000 minimum over 90 days."
+request_52,19241.76,affordable_later,wait,2024-06-15:28870,2024-06-15,none,"Wait until 2024-06-15, then pay INR 28,870 in full. Only INR 19,241.76 is safe today, and paying sooner would dip below your INR 41,500 minimum balance."
+request_53,464.04,affordable_with_plan,installments,2025-11-21:589.06|2025-12-19:589.06|2026-01-16:589.06,2026-01-15,stop:event_4925,"After you stop Delivery service plan (event_4925), use 3 installments of USD 589.06 starting 2025-11-21 (total USD 1,767.18). Only USD 464.04 is safe upfront today, and this plan protects your USD 2,100 minimum."
+request_54,2083.52,not_affordable,not_recommended,none,,none,"Do not proceed with the ZAR 121,528 request by 2026-08-21. Although ZAR 2,083.52 is safe today, no eligible plan completes the full amount while protecting the ZAR 37,000 minimum over 90 days."
+request_55,128738.85,affordable_with_plan,installments,2026-06-11:75781.33|2026-07-12:75781.33|2026-08-12:75781.33,2026-07-15,stop:event_5101,"After you stop Family streaming plan (event_5101), use 3 installments of INR 75,781.33 starting 2026-06-11 (total INR 227,343.99). Only INR 128,738.85 is safe upfront today, and this plan protects your INR 124,300 minimum."
+request_56,632.95,affordable_with_plan,partial_payment,2025-02-03:632.95|2025-02-15:248.61,2025-02-15,none,"Pay USD 632.95 today and the remaining USD 248.61 on 2025-02-15. This completes the full USD 881.56 request by 2025-03-13 while keeping at least USD 2,100 available."
+request_57,12819.59,affordable_later,wait,2026-06-15:61446,2026-06-15,none,"Wait until 2026-06-15, then pay ZAR 61,446 in full. Only ZAR 12,819.59 is safe today, and paying sooner would dip below your ZAR 42,700 minimum balance."
+request_58,14943838.97,affordable_with_plan,full_payment,2024-12-07:16226000,,stop:event_5358,"After you stop Community fitness plan (event_5358), pay IDR 16,226,000 today. Without optional spending changes only IDR 14,943,838.97 is safe today, but this plan keeps the IDR 14,433,900 minimum protected over 90 days."
+request_59,132758.55,affordable_with_plan,installments,2025-05-07:48741.33|2025-06-04:48741.33|2025-07-02:48741.33,,stop:event_5473,"After you stop Fitness club membership (event_5473), use 3 installments of INR 48,741.33 starting 2025-05-07 (total INR 146,223.99). Only INR 132,758.55 is safe upfront today, and this plan protects your INR 132,600 minimum."
+request_60,136.35,affordable_later,wait,2026-01-15:199.89,2026-01-15,none,"Wait until 2026-01-15, then pay USD 199.89 in full. Only USD 136.35 is safe today, and paying sooner would dip below your USD 400 minimum balance."
+request_61,29062,affordable_with_plan,installments,2024-03-17:10074.83|2024-04-17:10074.83|2024-05-18:10074.83,2024-03-03,none,"Use 3 installments of ZAR 10,074.83 starting 2024-03-17 (total ZAR 30,224.49). This matches your preferred payment methods and keeps your ZAR 36,700 minimum protected."
+request_62,404.23,affordable_now,full_payment,2025-08-05:404.23,2025-08-05,none,"Pay USD 404.23 today. This keeps your balance at or above USD 3,165.88 (minimum required: USD 1,300) over the next 90 days."
+request_63,37535,not_affordable,not_recommended,none,,none,"Do not proceed with the INR 343,900 request by 2026-09-17. Although INR 37,535 is safe today, no eligible plan completes the full amount while protecting the INR 153,500 minimum over 90 days."
+request_64,42648.36,affordable_with_plan,installments,2024-06-11:22082.67|2024-07-12:22082.67|2024-08-12:22082.67,2024-08-15,reduce_to:event_5951:950,"After you reduce Weekend entertainment (event_5951) to INR 950, use 3 installments of INR 22,082.67 starting 2024-06-11 (total INR 66,248.01). Only INR 42,648.36 is safe upfront today, and this plan protects your INR 36,100 minimum."
+request_65,5886.73,not_affordable,not_recommended,none,,none,"Do not proceed with the ZAR 54,340 request by 2025-11-25. Although ZAR 5,886.73 is safe today, no eligible plan completes the full amount while protecting the ZAR 15,500 minimum over 90 days."
+request_66,22200,affordable_now,full_payment,2026-04-03:22200,2026-04-03,none,"Pay INR 22,200 today. This keeps your balance at or above INR 197,893.66 (minimum required: INR 80,700) over the next 90 days."
+request_67,300.78,affordable_later,wait,2024-11-15:2094,2024-11-15,none,"Wait until 2024-11-15, then pay USD 2,094 in full. Only USD 300.78 is safe today, and paying sooner would dip below your USD 1,200 minimum balance."
+request_68,1444.92,affordable_with_plan,installments,2025-02-14:725.09|2025-03-14:725.09|2025-04-11:725.09,2025-03-15,none,"Use 3 installments of USD 725.09 starting 2025-02-14 (total USD 2,175.27). Only USD 1,444.92 is safe upfront today, and this plan protects your USD 1,500 minimum."
+request_69,529.1,affordable_now,full_payment,2026-01-04:529.1,2026-01-04,none,Pay EUR 529.10 today. This keeps your balance at or above EUR 723.71 (minimum required: EUR 700) over the next 90 days.
+request_70,50476.8,affordable_later,wait,2025-02-15:243900,2025-02-15,none,"Wait until 2025-02-15, then pay INR 243,900 in full. Only INR 50,476.80 is safe today, and paying sooner would dip below your INR 115,000 minimum balance."
+request_71,244128.26,not_affordable,not_recommended,none,,none,"Do not proceed with the IDR 21,451,000 request by 2025-05-28. Although IDR 244,128.26 is safe today, no eligible plan completes the full amount while protecting the IDR 8,884,800 minimum over 90 days."
+request_72,11330,affordable_now,full_payment,2026-07-05:11330,2026-07-05,none,"Pay ZAR 11,330 today. This keeps your balance at or above ZAR 12,429.26 (minimum required: ZAR 12,200) over the next 90 days."
+request_73,71400,affordable_now,full_payment,2023-01-20:71400,2023-01-20,none,"Pay INR 71,400 today. This keeps your balance at or above INR 113,366.11 (minimum required: INR 103,200) over the next 90 days."
+request_74,5010,affordable_now,full_payment,2025-08-04:5010,2025-08-04,none,"Pay ZAR 5,010 today. This keeps your balance at or above ZAR 65,046.90 (minimum required: ZAR 21,900) over the next 90 days."
+request_75,13211.62,not_affordable,not_recommended,none,,none,"Do not proceed with the ZAR 28,270 request by 2026-06-12. Although ZAR 13,211.62 is safe today, no eligible plan completes the full amount while protecting the ZAR 39,000 minimum over 90 days."
+request_76,324.31,not_affordable,not_recommended,none,,none,"Do not proceed with the USD 4,455.60 request by 2024-07-30. Although USD 324.31 is safe today, no eligible plan completes the full amount while protecting the USD 1,800 minimum over 90 days."
+request_77,59542.65,not_affordable,not_recommended,none,2025-11-15,none,"Do not proceed with the INR 60,700 request by 2025-11-14. Although INR 59,542.65 is safe today, no eligible plan completes the full amount while protecting the INR 82,200 minimum over 90 days."
+request_78,43817.88,not_affordable,not_recommended,none,2025-10-15,none,"Do not proceed with the INR 50,200 request by 2025-10-14. Although INR 43,817.88 is safe today, no eligible plan completes the full amount while protecting the INR 55,200 minimum over 90 days."
+request_79,313.14,not_affordable,not_recommended,none,,none,"Do not proceed with the EUR 2,151.60 request by 2024-11-01. Although EUR 313.14 is safe today, no eligible plan completes the full amount while protecting the EUR 1,000 minimum over 90 days."
+request_80,0,not_affordable,not_recommended,none,,none,"Do not make this INR 217,500 payment by 2025-02-21. None of the available options keeps your INR 121,300 minimum balance protected over the next 90 days."
+request_81,2076,affordable_now,full_payment,2026-07-03:2076,2026-07-03,none,"Pay USD 2,076 today. This keeps your balance at or above USD 1,794.24 (minimum required: USD 1,600) over the next 90 days."
+request_82,394.62,affordable_later,wait,2025-02-15:1405.2,2025-02-15,none,"Wait until 2025-02-15, then pay USD 1,405.20 in full. Only USD 394.62 is safe today, and paying sooner would dip below your USD 1,100 minimum balance."
+request_83,0,not_affordable,not_recommended,none,,none,"Do not make this INR 156,200 payment by 2025-06-17. None of the available options keeps your INR 37,800 minimum balance protected over the next 90 days."
+request_84,26213.28,affordable_later,wait,2026-06-15:95400,2026-06-15,none,"Wait until 2026-06-15, then pay INR 95,400 in full. Only INR 26,213.28 is safe today, and paying sooner would dip below your INR 91,300 minimum balance."
+request_85,392399.89,not_affordable,not_recommended,none,,none,"Do not proceed with the IDR 19,304,000 request by 2024-04-26. Although IDR 392,399.89 is safe today, no eligible plan completes the full amount while protecting the IDR 6,396,300 minimum over 90 days."
+request_86,46300,affordable_now,full_payment,2025-08-03:46300,2025-08-03,none,"Pay INR 46,300 today. This keeps your balance at or above INR 88,514.78 (minimum required: INR 84,900) over the next 90 days."
+request_87,0,not_affordable,not_recommended,none,,none,"Do not make this INR 487,900 payment by 2026-03-15. None of the available options keeps your INR 185,900 minimum balance protected over the next 90 days."
+request_88,10735.77,affordable_with_plan,installments,2024-06-14:9045.23|2024-07-15:9045.23|2024-08-15:9045.23,2024-07-15,none,"Use 3 installments of ZAR 9,045.23 starting 2024-06-14 (total ZAR 27,135.69). Only ZAR 10,735.77 is safe upfront today, and this plan protects your ZAR 25,800 minimum."
+request_89,9392480.17,affordable_with_plan,installments,2025-11-18:4768746.67|2025-12-16:4768746.67|2026-01-13:4768746.67,2026-01-15,stop:event_8335|reduce_to:event_8337:266760,"After you stop Video streaming plan (event_8335) and reduce Monthly shopping spend (event_8337) to IDR 266,760, use 3 installments of IDR 4,768,746.67 starting 2025-11-18 (total IDR 14,306,240.01). Only IDR 9,392,480.17 is safe upfront today, and this plan protects your IDR 12,534,700 minimum."
+request_90,2560,affordable_now,full_payment,2026-07-06:2560,2026-07-06,none,"Pay ZAR 2,560 today. This keeps your balance at or above ZAR 21,734.99 (minimum required: ZAR 7,600) over the next 90 days."
+request_91,482.06,affordable_later,wait,2024-11-15:1927.2,2024-11-15,none,"Wait until 2024-11-15, then pay EUR 1,927.20 in full. Only EUR 482.06 is safe today, and paying sooner would dip below your EUR 2,100 minimum balance."
+request_92,34034,affordable_now,full_payment,2025-02-05:34034,2025-02-05,none,"Pay ZAR 34,034 today. This keeps your balance at or above ZAR 29,782.63 (minimum required: ZAR 28,100) over the next 90 days."
+request_93,1729.2,affordable_now,full_payment,2026-04-07:1729.2,2026-04-07,none,"Pay USD 1,729.20 today. This keeps your balance at or above USD 2,002.58 (minimum required: USD 1,900) over the next 90 days."
+request_94,572,affordable_now,full_payment,2024-12-04:572,2024-12-04,none,"Pay EUR 572 today. This keeps your balance at or above EUR 1,233.45 (minimum required: EUR 600) over the next 90 days."
+request_95,35116.61,not_affordable,not_recommended,none,,none,"Do not proceed with the INR 553,000 request by 2025-07-14. Although INR 35,116.61 is safe today, no eligible plan completes the full amount while protecting the INR 145,500 minimum over 90 days."
+request_96,72758.96,affordable_with_plan,installments,2026-01-10:31269.33|2026-02-09:31269.33|2026-03-11:31269.33,2026-02-15,stop:event_8914,"After you stop Food delivery membership (event_8914), use 3 installments of INR 31,269.33 starting 2026-01-10 (total INR 93,807.99). Only INR 72,758.96 is safe upfront today, and this plan protects your INR 56,500 minimum."
+request_97,1599.8,affordable_with_plan,installments,2024-03-19:8145.28|2024-04-19:8145.28|2024-05-20:8145.28,2024-04-15,none,"Use 3 installments of ZAR 8,145.28 starting 2024-03-19 (total ZAR 24,435.84). Only ZAR 1,599.80 is safe upfront today, and this plan protects your ZAR 29,700 minimum."
+request_98,6553.28,affordable_later,wait,2025-10-15:27148,2025-10-15,none,"Wait until 2025-10-15, then pay ZAR 27,148 in full. Only ZAR 6,553.28 is safe today, and paying sooner would dip below your ZAR 30,000 minimum balance."
+request_99,17445.43,affordable_with_plan,full_payment,2026-07-04:18062,2026-07-15,stop:event_9188,"After you stop Family streaming plan (event_9188), pay ZAR 18,062 today. Without optional spending changes only ZAR 17,445.43 is safe today, but this plan keeps the ZAR 49,100 minimum protected over 90 days."
+request_100,26952.24,affordable_with_plan,installments,2024-06-13:12866.19|2024-07-14:12866.19|2024-08-14:12866.19,2024-07-15,none,"Use 3 installments of ZAR 12,866.19 starting 2024-06-13 (total ZAR 38,598.57). Only ZAR 26,952.24 is safe upfront today, and this plan protects your ZAR 32,500 minimum."
+request_101,143500,affordable_now,full_payment,2025-11-03:143500,2025-11-03,none,"Pay INR 143,500 today. This keeps your balance at or above INR 200,760.42 (minimum required: INR 187,400) over the next 90 days."
+request_102,1716,affordable_with_plan,installments,2026-04-05:594.88|2026-05-05:594.88|2026-06-04:594.88,2026-04-05,none,"Use 3 installments of EUR 594.88 starting 2026-04-05 (total EUR 1,784.64). This matches your preferred payment methods and keeps your EUR 900 minimum protected."
+request_103,2146.57,not_affordable,not_recommended,none,,none,"Do not proceed with the INR 368,300 request by 2024-10-07. Although INR 2,146.57 is safe today, no eligible plan completes the full amount while protecting the INR 125,500 minimum over 90 days."
+request_104,9536.25,not_affordable,not_recommended,none,,none,"Do not proceed with the ZAR 17,204 request by 2025-04-15. Although ZAR 9,536.25 is safe today, no eligible plan completes the full amount while protecting the ZAR 24,700 minimum over 90 days."
+request_105,51360.03,affordable_with_plan,full_payment,2026-06-08:53500,2026-06-15,reduce_to:event_9720:1632,"After you reduce Household shopping (event_9720) to INR 1,632, pay INR 53,500 today. Without optional spending changes only INR 51,360.03 is safe today, but this plan keeps the INR 73,900 minimum protected over 90 days."
+request_106,463.22,affordable_later,wait,2025-02-15:2207.7,2025-02-15,none,"Wait until 2025-02-15, then pay EUR 2,207.70 in full. Only EUR 463.22 is safe today, and paying sooner would dip below your EUR 1,200 minimum balance."
+request_107,0,not_affordable,not_recommended,none,,none,"Do not make this EUR 2,534.40 payment by 2025-07-04. None of the available options keeps your EUR 1,600 minimum balance protected over the next 90 days."
+request_108,1717.4,not_affordable,not_recommended,none,,none,"Do not proceed with the ZAR 55,308 request by 2026-07-26. Although ZAR 1,717.40 is safe today, no eligible plan completes the full amount while protecting the ZAR 24,100 minimum over 90 days."
+request_109,472.92,affordable_with_plan,installments,2024-03-18:645.98|2024-04-18:645.98|2024-05-19:645.98,2024-05-15,stop:event_10080|stop:event_10081,"After you stop Shared storage plan (event_10080) and stop Video streaming plan (event_10081), use 3 installments of EUR 645.98 starting 2024-03-18 (total EUR 1,937.94). Only EUR 472.92 is safe upfront today, and this plan protects your EUR 1,700 minimum."
+request_110,22352,affordable_with_plan,installments,2025-08-06:7748.69|2025-09-03:7748.69|2025-10-01:7748.69,2025-08-06,none,"Use 3 installments of ZAR 7,748.69 starting 2025-08-06 (total ZAR 23,246.07). This matches your preferred payment methods and keeps your ZAR 11,200 minimum protected."
+request_111,16625000,affordable_now,full_payment,2026-04-03:16625000,2026-04-03,none,"Pay IDR 16,625,000 today. This keeps your balance at or above IDR 23,719,944.48 (minimum required: IDR 23,022,800) over the next 90 days."
+request_112,271.7,affordable_now,full_payment,2024-06-05:271.7,2024-06-05,none,Pay EUR 271.70 today. This keeps your balance at or above EUR 515.56 (minimum required: EUR 500) over the next 90 days.
+request_113,19478.27,affordable_later,wait,2026-10-15:36500,2026-10-15,none,"Wait until 2026-10-15, then pay INR 36,500 in full. Only INR 19,478.27 is safe today, and paying sooner would dip below your INR 82,300 minimum balance."
+request_114,54888.32,not_affordable,not_recommended,none,2026-01-15,none,"Do not proceed with the INR 65,300 request by 2026-01-14. Although INR 54,888.32 is safe today, no eligible plan completes the full amount while protecting the INR 113,400 minimum over 90 days."
+request_115,14648.43,affordable_later,wait,2024-11-15:80500,2024-11-15,none,"Wait until 2024-11-15, then pay INR 80,500 in full. Only INR 14,648.43 is safe today, and paying sooner would dip below your INR 38,800 minimum balance."
+request_116,9179.84,not_affordable,not_recommended,none,,none,"Do not proceed with the INR 241,200 request by 2025-04-16. Although INR 9,179.84 is safe today, no eligible plan completes the full amount while protecting the INR 80,300 minimum over 90 days."
+request_117,859.1,affordable_with_plan,full_payment,2026-07-05:880,2026-07-15,stop:event_10833,"After you stop Family streaming plan (event_10833), pay EUR 880 today. Without optional spending changes only EUR 859.10 is safe today, but this plan keeps the EUR 1,000 minimum protected over 90 days."
+request_118,649.88,affordable_with_plan,installments,2024-12-07:255.87|2025-01-07:255.87|2025-02-07:255.87,2025-02-15,stop:event_10912,"After you stop Streaming subscription (event_10912), use 3 installments of EUR 255.87 starting 2024-12-07 (total EUR 767.61). Only EUR 649.88 is safe upfront today, and this plan protects your EUR 600 minimum."
+request_119,0,not_affordable,not_recommended,none,,none,"Do not make this INR 203,500 payment by 2025-07-17. None of the available options keeps your INR 151,200 minimum balance protected over the next 90 days."
+request_120,7714000,affordable_now,full_payment,2026-04-06:7714000,2026-04-06,none,"Pay IDR 7,714,000 today. This keeps your balance at or above IDR 21,514,692.20 (minimum required: IDR 20,050,300) over the next 90 days."
+request_121,633.6,affordable_now,full_payment,2024-03-03:633.6,2024-03-03,none,Pay USD 633.60 today. This keeps your balance at or above USD 877.10 (minimum required: USD 800) over the next 90 days.
+request_122,20558000,affordable_with_plan,installments,2025-08-05:7126773.33|2025-09-02:7126773.33|2025-09-30:7126773.33,2025-08-05,none,"Use 3 installments of IDR 7,126,773.33 starting 2025-08-05 (total IDR 21,380,319.99). This matches your preferred payment methods and keeps your IDR 12,588,500 minimum protected."
+request_123,0,not_affordable,not_recommended,none,,none,"Do not make this IDR 4,076,000 payment by 2026-03-28. None of the available options keeps your IDR 18,091,200 minimum balance protected over the next 90 days."
+request_124,1392.45,affordable_with_plan,installments,2024-06-11:1076.12|2024-07-12:1076.12|2024-08-12:1076.12,2024-07-15,stop:event_11448,"After you stop Music service subscription (event_11448), use 3 installments of EUR 1,076.12 starting 2024-06-11 (total EUR 3,228.36). Only EUR 1,392.45 is safe upfront today, and this plan protects your EUR 1,600 minimum."
+request_125,5834.63,not_affordable,not_recommended,none,2025-11-15,none,"Do not proceed with the ZAR 6,468 request by 2025-11-14. Although ZAR 5,834.63 is safe today, no eligible plan completes the full amount while protecting the ZAR 11,300 minimum over 90 days."
+request_126,154831.86,affordable_with_plan,full_payment,2026-07-03:159600,2026-09-08,reduce_to:event_11638:1784,"After you reduce Monthly shopping spend (event_11638) to INR 1,784, pay INR 159,600 today. Without optional spending changes only INR 154,831.86 is safe today, but this plan keeps the INR 129,700 minimum protected over 90 days."
+request_127,0,not_affordable,not_recommended,none,,none,"Do not make this ZAR 23,980 payment by 2024-10-18. None of the available options keeps your ZAR 41,000 minimum balance protected over the next 90 days."
+request_128,25168,affordable_now,full_payment,2025-02-07:25168,2025-02-07,none,"Pay ZAR 25,168 today. This keeps your balance at or above ZAR 43,993.49 (minimum required: ZAR 42,600) over the next 90 days."
+request_129,111.57,not_affordable,not_recommended,none,,none,"Do not proceed with the USD 2,668.80 request by 2026-06-18. Although USD 111.57 is safe today, no eligible plan completes the full amount while protecting the USD 800 minimum over 90 days."
+request_130,373.31,affordable_later,wait,2025-01-15:1978.8,2025-01-15,none,"Wait until 2025-01-15, then pay USD 1,978.80 in full. Only USD 373.31 is safe today, and paying sooner would dip below your USD 1,400 minimum balance."
+request_131,1354.05,affordable_with_plan,installments,2025-05-06:643.14|2025-06-03:643.14|2025-07-01:643.14,2025-06-15,none,"Use 3 installments of USD 643.14 starting 2025-05-06 (total USD 1,929.42). Only USD 1,354.05 is safe upfront today, and this plan protects your USD 1,100 minimum."
+request_132,262,affordable_later,wait,2026-01-15:379.86,2026-01-15,none,"Wait until 2026-01-15, then pay USD 379.86 in full. Only USD 262 is safe today, and paying sooner would dip below your USD 1,100 minimum balance."
+request_133,0,not_affordable,not_recommended,none,,none,"Do not make this IDR 15,770,000 payment by 2024-03-29. None of the available options keeps your IDR 9,986,200 minimum balance protected over the next 90 days."
+request_134,4461408.14,affordable_later,wait,2025-10-15:21831000,2025-10-15,none,"Wait until 2025-10-15, then pay IDR 21,831,000 in full. Only IDR 4,461,408.14 is safe today, and paying sooner would dip below your IDR 15,902,500 minimum balance."
+request_135,283.19,affordable_with_plan,full_payment,2026-07-06:304.8,2026-07-15,stop:event_12413,"After you stop Video streaming plan (event_12413), pay USD 304.80 today. Without optional spending changes only USD 283.19 is safe today, but this plan keeps the USD 500 minimum protected over 90 days."
+request_136,528.5,affordable_with_plan,full_payment,2024-06-03:560.4,2024-06-15,reduce_to:event_12498:27.2,"After you reduce Household shopping (event_12498) to USD 27.20, pay USD 560.40 today. Without optional spending changes only USD 528.50 is safe today, but this plan keeps the USD 1,100 minimum protected over 90 days."
+request_137,25682.47,affordable_later,wait,2026-01-15:80100,2026-01-15,none,"Wait until 2026-01-15, then pay INR 80,100 in full. Only INR 25,682.47 is safe today, and paying sooner would dip below your INR 71,800 minimum balance."
+request_138,860.56,affordable_with_plan,partial_payment,2026-04-07:860.56|2026-04-15:396.38,2026-04-15,none,"Pay EUR 860.56 today and the remaining EUR 396.38 on 2026-04-15. This completes the full EUR 1,256.94 request by 2026-06-05 while keeping at least EUR 2,300 available."
+request_139,1331.5,not_affordable,not_recommended,none,2024-11-15,none,"Do not proceed with the USD 2,316 request by 2024-11-17. Although USD 1,331.50 is safe today, no eligible plan completes the full amount while protecting the USD 1,500 minimum over 90 days."
+request_140,1428.8,not_affordable,not_recommended,none,,none,"Do not proceed with the ZAR 62,832 request by 2025-03-04. Although ZAR 1,428.80 is safe today, no eligible plan completes the full amount while protecting the ZAR 21,600 minimum over 90 days."
+request_141,20438.08,not_affordable,not_recommended,none,,none,"Do not proceed with the INR 171,600 request by 2026-02-12. Although INR 20,438.08 is safe today, no eligible plan completes the full amount while protecting the INR 67,300 minimum over 90 days."
+request_142,1263.6,affordable_now,full_payment,2024-12-05:1263.6,2024-12-05,none,"Pay USD 1,263.60 today. This keeps your balance at or above USD 3,745.69 (minimum required: USD 1,700) over the next 90 days."
+request_143,2501.34,affordable_later,wait,2025-07-15:12584,2025-07-15,none,"Wait until 2025-07-15, then pay ZAR 12,584 in full. Only ZAR 2,501.34 is safe today, and paying sooner would dip below your ZAR 11,300 minimum balance."
+request_144,233.34,affordable_now,full_payment,2026-07-04:233.34,2026-07-04,none,Pay USD 233.34 today. This keeps your balance at or above USD 616.71 (minimum required: USD 600) over the next 90 days.
+request_145,27650.11,affordable_with_plan,installments,2024-03-20:75365.33|2024-04-20:75365.33|2024-05-21:75365.33,2024-05-15,reduce_to:event_13409:3335,"After you reduce Takeaway order (event_13409) to INR 3,335, use 3 installments of INR 75,365.33 starting 2024-03-20 (total INR 226,095.99). Only INR 27,650.11 is safe upfront today, and this plan protects your INR 155,400 minimum."
+request_146,16037.1,not_affordable,not_recommended,none,,none,"Do not proceed with the INR 449,400 request by 2025-10-17. Although INR 16,037.10 is safe today, no eligible plan completes the full amount while protecting the INR 108,600 minimum over 90 days."
+request_147,0,not_affordable,not_recommended,none,,none,"Do not make this EUR 1,129.70 payment by 2026-06-07. None of the available options keeps your EUR 900 minimum balance protected over the next 90 days."
+request_148,7127.02,affordable_with_plan,installments,2024-06-14:7710.56|2024-07-15:7710.56|2024-08-15:7710.56,2024-08-15,stop:event_13593,"After you stop Community fitness plan (event_13593), use 3 installments of ZAR 7,710.56 starting 2024-06-14 (total ZAR 23,131.68). Only ZAR 7,127.02 is safe upfront today, and this plan protects your ZAR 20,000 minimum."
+request_149,22257.37,affordable_with_plan,installments,2025-11-18:12706.03|2025-12-16:12706.03|2026-01-13:12706.03,2025-12-15,none,"Use 3 installments of ZAR 12,706.03 starting 2025-11-18 (total ZAR 38,118.09). Only ZAR 22,257.37 is safe upfront today, and this plan protects your ZAR 42,100 minimum."
+request_150,255.74,affordable_with_plan,installments,2026-01-06:171.98|2026-02-05:171.98|2026-03-07:171.98,2026-03-15,stop:event_13786|reduce_to:event_13787:16,"After you stop Family streaming plan (event_13786) and reduce Online retail purchases (event_13787) to EUR 16, use 3 installments of EUR 171.98 starting 2026-01-06 (total EUR 515.94). Only EUR 255.74 is safe upfront today, and this plan protects your EUR 700 minimum."
+request_151,26999000,affordable_now,full_payment,2024-09-03:26999000,2024-09-03,none,"Pay IDR 26,999,000 today. This keeps your balance at or above IDR 32,254,800.77 (minimum required: IDR 31,633,600) over the next 90 days."
+request_152,11084.9,affordable_with_plan,installments,2025-02-12:4812.43|2025-03-12:4812.43|2025-04-09:4812.43,2025-04-15,stop:event_13957|reduce_to:event_14024:234.3,"After you stop Music subscription (event_13957) and reduce Coffee shop (event_14024) to ZAR 234.30, use 3 installments of ZAR 4,812.43 starting 2025-02-12 (total ZAR 14,437.29). Only ZAR 11,084.90 is safe upfront today, and this plan protects your ZAR 11,900 minimum."
+request_153,15.2,not_affordable,not_recommended,none,,none,"Do not proceed with the USD 2,830.80 request by 2026-09-24. Although USD 15.20 is safe today, no eligible plan completes the full amount while protecting the USD 1,400 minimum over 90 days."
+request_154,1625.8,affordable_with_plan,installments,2024-12-04:563.61|2025-01-04:563.61|2025-02-04:563.61,2024-12-04,reduce_to:event_14186:27.2,"After you reduce Personal shopping (event_14186) to EUR 27.20, use 3 installments of EUR 563.61 starting 2024-12-04 (total EUR 1,690.83). This matches your preferred payment methods and keeps your EUR 1,300 minimum protected."
+request_155,13179.24,not_affordable,not_recommended,none,,none,"Do not proceed with the INR 112,500 request by 2025-05-20. Although INR 13,179.24 is safe today, no eligible plan completes the full amount while protecting the INR 56,300 minimum over 90 days."
+request_156,9491.14,affordable_later,wait,2026-06-15:43076,2026-06-15,none,"Wait until 2026-06-15, then pay ZAR 43,076 in full. Only ZAR 9,491.14 is safe today, and paying sooner would dip below your ZAR 26,900 minimum balance."
+request_157,4775248.01,affordable_later,wait,2024-04-15:23503000,2024-04-15,none,"Wait until 2024-04-15, then pay IDR 23,503,000 in full. Only IDR 4,775,248.01 is safe today, and paying sooner would dip below your IDR 15,714,100 minimum balance."
+request_158,242600,affordable_with_plan,installments,2025-08-07:84101.33|2025-09-04:84101.33|2025-10-02:84101.33,2025-08-07,none,"Use 3 installments of INR 84,101.33 starting 2025-08-07 (total INR 252,303.99). This matches your preferred payment methods and keeps your INR 131,400 minimum protected."
+request_159,0,not_affordable,not_recommended,none,,none,"Do not make this ZAR 13,398 payment by 2026-03-20. None of the available options keeps your ZAR 8,700 minimum balance protected over the next 90 days."
+request_160,569.52,affordable_with_plan,installments,2024-06-13:432.05|2024-07-14:432.05|2024-08-14:432.05,2024-07-15,none,"Use 3 installments of EUR 432.05 starting 2024-06-13 (total EUR 1,296.15). Only EUR 569.52 is safe upfront today, and this plan protects your EUR 1,200 minimum."
+request_161,0,not_affordable,not_recommended,none,,none,"Do not make this IDR 21,204,000 payment by 2026-01-15. None of the available options keeps your IDR 23,010,400 minimum balance protected over the next 90 days."
+request_162,1255094.8,not_affordable,not_recommended,none,,none,"Do not proceed with the IDR 83,923,000 request by 2026-08-26. Although IDR 1,255,094.80 is safe today, no eligible plan completes the full amount while protecting the IDR 24,161,100 minimum over 90 days."
+request_163,8809583.4,affordable_with_plan,installments,2024-09-10:6692053.33|2024-10-11:6692053.33|2024-11-11:6692053.33,2024-11-15,reduce_to:event_15018:664050,"After you reduce Neighbourhood restaurant (event_15018) to IDR 664,050, use 3 installments of IDR 6,692,053.33 starting 2024-09-10 (total IDR 20,076,159.99). Only IDR 8,809,583.40 is safe upfront today, and this plan protects your IDR 26,728,700 minimum."
+request_164,27018000,affordable_with_plan,installments,2025-02-11:9366240|2025-03-11:9366240|2025-04-08:9366240,2025-02-04,none,"Use 3 installments of IDR 9,366,240 starting 2025-02-11 (total IDR 28,098,720). This matches your preferred payment methods and keeps your IDR 29,550,500 minimum protected."
+request_165,68752.36,affordable_with_plan,full_payment,2026-04-06:80600,,stop:event_15135|reduce_to:event_15136:1048,"After you stop Video streaming plan (event_15135) and reduce Online retail purchases (event_15136) to INR 1,048, pay INR 80,600 today. Without optional spending changes only INR 68,752.36 is safe today, but this plan keeps the INR 95,000 minimum protected over 90 days."
+request_166,2907.6,affordable_with_plan,installments,2024-12-03:1007.97|2025-01-03:1007.97|2025-02-03:1007.97,2024-12-03,none,"Use 3 installments of USD 1,007.97 starting 2024-12-03 (total USD 3,023.91). This matches your preferred payment methods and keeps your USD 1,700 minimum protected."
+request_167,43802,affordable_now,full_payment,2025-05-05:43802,2025-05-05,none,"Pay ZAR 43,802 today. This keeps your balance at or above ZAR 43,192.83 (minimum required: ZAR 31,200) over the next 90 days."
+request_168,30444.55,affordable_with_plan,partial_payment,2026-01-07:30444.55|2026-02-15:18935.45,2026-02-15,none,"Pay INR 30,444.55 today and the remaining INR 18,935.45 on 2026-02-15. This completes the full INR 49,380 request by 2026-03-16 while keeping at least INR 114,400 available."
+request_169,41976,affordable_now,full_payment,2024-03-04:41976,2024-03-04,none,"Pay ZAR 41,976 today. This keeps your balance at or above ZAR 23,799.66 (minimum required: ZAR 18,700) over the next 90 days."
+request_170,29866830.92,affordable_with_plan,installments,2025-08-06:12804480|2025-09-03:12804480|2025-10-01:12804480,2025-09-15,none,"Use 3 installments of IDR 12,804,480 starting 2025-08-06 (total IDR 38,413,440). Only IDR 29,866,830.92 is safe upfront today, and this plan protects your IDR 24,715,800 minimum."
+request_171,33.03,not_affordable,not_recommended,none,,none,"Do not proceed with the EUR 1,878.80 request by 2026-09-10. Although EUR 33.03 is safe today, no eligible plan completes the full amount while protecting the EUR 500 minimum over 90 days."
+request_172,9077.61,affordable_with_plan,partial_payment,2024-06-05:9077.61|2024-06-15:1122.39,2024-06-15,none,"Pay ZAR 9,077.61 today and the remaining ZAR 1,122.39 on 2024-06-15. This completes the full ZAR 10,200 request by 2024-07-15 while keeping at least ZAR 27,200 available."
+request_173,55371.35,affordable_with_plan,installments,2025-11-21:39173.33|2025-12-19:39173.33|2026-01-16:39173.33,2026-01-15,none,"Use 3 installments of INR 39,173.33 starting 2025-11-21 (total INR 117,519.99). Only INR 55,371.35 is safe upfront today, and this plan protects your INR 79,100 minimum."
+request_174,1075.34,affordable_with_plan,installments,2026-04-04:397.35|2026-05-04:397.35|2026-06-03:397.35,,stop:event_15975|reduce_to:event_15976:16.8,"After you stop Video streaming plan (event_15975) and reduce Household shopping (event_15976) to EUR 16.80, use 3 installments of EUR 397.35 starting 2026-04-04 (total EUR 1,192.05). Only EUR 1,075.34 is safe upfront today, and this plan protects your EUR 700 minimum."
+request_175,2346.3,affordable_now,full_payment,2024-09-06:2346.3,2024-09-06,none,"Pay EUR 2,346.30 today. This keeps your balance at or above EUR 1,908.34 (minimum required: EUR 1,700) over the next 90 days."
+request_176,26.37,not_affordable,not_recommended,none,,none,"Do not proceed with the EUR 1,239.70 request by 2025-02-27. Although EUR 26.37 is safe today, no eligible plan completes the full amount while protecting the EUR 600 minimum over 90 days."
+request_177,1017.6,affordable_now,full_payment,2026-01-05:1017.6,2026-01-05,none,"Pay USD 1,017.60 today. This keeps your balance at or above USD 1,390.51 (minimum required: USD 1,300) over the next 90 days."
+request_178,2938.1,affordable_with_plan,installments,2024-12-07:1018.54|2025-01-07:1018.54|2025-02-07:1018.54,2024-12-07,none,"Use 3 installments of EUR 1,018.54 starting 2024-12-07 (total EUR 3,055.62). This matches your preferred payment methods and keeps your EUR 1,400 minimum protected."
+request_179,6584779.79,affordable_later,wait,2025-07-15:41648000,2025-07-15,none,"Wait until 2025-07-15, then pay IDR 41,648,000 in full. Only IDR 6,584,779.79 is safe today, and paying sooner would dip below your IDR 41,430,800 minimum balance."
+request_180,66500,affordable_now,full_payment,2026-07-06:66500,2026-07-06,none,"Pay INR 66,500 today. This keeps your balance at or above INR 47,440.38 (minimum required: INR 37,300) over the next 90 days."
+request_181,474.56,not_affordable,not_recommended,none,,none,"Do not proceed with the USD 5,059.20 request by 2024-04-07. Although USD 474.56 is safe today, no eligible plan completes the full amount while protecting the USD 2,000 minimum over 90 days."
+request_182,65714,affordable_now,full_payment,2025-08-05:65714,2025-08-05,none,"Pay ZAR 65,714 today. This keeps your balance at or above ZAR 42,771.26 (minimum required: ZAR 31,100) over the next 90 days."
+request_183,22982284.09,affordable_with_plan,installments,2026-04-10:9313546.67|2026-05-10:9313546.67|2026-06-09:9313546.67,2026-05-15,stop:event_16813,"After you stop Shared storage plan (event_16813), use 3 installments of IDR 9,313,546.67 starting 2026-04-10 (total IDR 27,940,640.01). Only IDR 22,982,284.09 is safe upfront today, and this plan protects your IDR 11,878,300 minimum."
+request_184,7134.14,not_affordable,not_recommended,none,,none,"Do not proceed with the INR 251,900 request by 2024-07-30. Although INR 7,134.14 is safe today, no eligible plan completes the full amount while protecting the INR 110,800 minimum over 90 days."
+request_185,309.85,affordable_later,wait,2026-01-15:1257.3,2026-01-15,none,"Wait until 2026-01-15, then pay EUR 1,257.30 in full. Only EUR 309.85 is safe today, and paying sooner would dip below your EUR 1,300 minimum balance."
+request_186,4156.69,affordable_later,wait,2026-03-15:26554,2026-03-15,none,"Wait until 2026-03-15, then pay ZAR 26,554 in full. Only ZAR 4,156.69 is safe today, and paying sooner would dip below your ZAR 22,000 minimum balance."
+request_187,37844.44,affordable_later,wait,2024-11-15:187500,2024-11-15,none,"Wait until 2024-11-15, then pay INR 187,500 in full. Only INR 37,844.44 is safe today, and paying sooner would dip below your INR 128,300 minimum balance."
+request_188,102.94,not_affordable,not_recommended,none,,none,"Do not proceed with the EUR 2,464 request by 2025-03-04. Although EUR 102.94 is safe today, no eligible plan completes the full amount while protecting the EUR 900 minimum over 90 days."
+request_189,488.4,affordable_now,full_payment,2026-07-04:488.4,2026-07-04,none,Pay EUR 488.40 today. This keeps your balance at or above EUR 474.49 (minimum required: EUR 400) over the next 90 days.
+request_190,474.59,affordable_later,wait,2025-02-15:2557.5,2025-02-15,none,"Wait until 2025-02-15, then pay EUR 2,557.50 in full. Only EUR 474.59 is safe today, and paying sooner would dip below your EUR 1,600 minimum balance."
+request_191,664.4,affordable_now,full_payment,2025-05-03:664.4,2025-05-03,none,Pay EUR 664.40 today. This keeps your balance at or above EUR 601.50 (minimum required: EUR 500) over the next 90 days.
+request_192,107.8,not_affordable,not_recommended,none,,none,"Do not proceed with the USD 2,046 request by 2026-05-11. Although USD 107.80 is safe today, no eligible plan completes the full amount while protecting the USD 1,000 minimum over 90 days."
+request_193,33.63,affordable_with_plan,installments,2024-03-21:420.23|2024-04-21:420.23|2024-05-22:420.23,2024-03-15,none,"Use 3 installments of EUR 420.23 starting 2024-03-21 (total EUR 1,260.69). Only EUR 33.63 is safe upfront today, and this plan protects your EUR 1,000 minimum."
+request_194,39008.42,affordable_later,wait,2025-10-15:132800,2025-10-15,none,"Wait until 2025-10-15, then pay INR 132,800 in full. Only INR 39,008.42 is safe today, and paying sooner would dip below your INR 113,600 minimum balance."
+request_195,965.93,affordable_with_plan,installments,2026-01-09:405.74|2026-02-08:405.74|2026-03-10:405.74,2026-02-15,reduce_to:event_17955:12,"After you reduce Streaming subscription (event_17955) to EUR 12, use 3 installments of EUR 405.74 starting 2026-01-09 (total EUR 1,217.22). Only EUR 965.93 is safe upfront today, and this plan protects your EUR 700 minimum."
+request_196,762.3,affordable_now,full_payment,2024-06-03:762.3,2024-06-03,none,Pay EUR 762.30 today. This keeps your balance at or above EUR 664.77 (minimum required: EUR 500) over the next 90 days.
+request_197,0,not_affordable,not_recommended,none,,none,"Do not make this IDR 50,939,000 payment by 2026-01-21. None of the available options keeps your IDR 26,245,900 minimum balance protected over the next 90 days."
+request_198,185800,affordable_now,full_payment,2026-07-07:185800,2026-07-07,none,"Pay INR 185,800 today. This keeps your balance at or above INR 157,332.65 (minimum required: INR 124,300) over the next 90 days."
+request_199,23674000,affordable_with_plan,installments,2024-09-07:8206986.67|2024-10-08:8206986.67|2024-11-08:8206986.67,2024-09-04,none,"Use 3 installments of IDR 8,206,986.67 starting 2024-09-07 (total IDR 24,620,960.01). This matches your preferred payment methods and keeps your IDR 25,359,500 minimum protected."
+request_200,21717000,affordable_now,full_payment,2025-02-06:21717000,2025-02-06,none,"Pay IDR 21,717,000 today. This keeps your balance at or above IDR 24,351,759.97 (minimum required: IDR 20,114,600) over the next 90 days."
+request_201,23122198.09,affordable_with_plan,full_payment,2026-04-03:23997000,,stop:event_18493,"After you stop Streaming subscription (event_18493), pay IDR 23,997,000 today. Without optional spending changes only IDR 23,122,198.09 is safe today, but this plan keeps the IDR 17,304,500 minimum protected over 90 days."
+request_202,123900,affordable_now,full_payment,2024-12-05:123900,2024-12-05,none,"Pay INR 123,900 today. This keeps your balance at or above INR 170,819.90 (minimum required: INR 147,800) over the next 90 days."
+request_203,861.09,not_affordable,not_recommended,none,,none,"Do not proceed with the EUR 1,442.10 request by 2025-07-08. Although EUR 861.09 is safe today, no eligible plan completes the full amount while protecting the EUR 1,400 minimum over 90 days."
+request_204,572.06,affordable_later,wait,2026-01-15:588.74,2026-01-15,none,"Wait until 2026-01-15, then pay EUR 588.74 in full. Only EUR 572.06 is safe today, and paying sooner would dip below your EUR 1,300 minimum balance."
+request_205,10621000,affordable_now,full_payment,2024-03-06:10621000,2024-03-06,none,"Pay IDR 10,621,000 today. This keeps your balance at or above IDR 15,505,567.73 (minimum required: IDR 13,994,300) over the next 90 days."
+request_206,1404.7,affordable_with_plan,installments,2025-08-03:486.96|2025-08-31:486.96|2025-09-28:486.96,2025-08-03,none,"Use 3 installments of EUR 486.96 starting 2025-08-03 (total EUR 1,460.88). This matches your preferred payment methods and keeps your EUR 900 minimum protected."
+request_207,4516.76,affordable_later,wait,2026-07-15:11830,2026-07-15,none,"Wait until 2026-07-15, then pay ZAR 11,830 in full. Only ZAR 4,516.76 is safe today, and paying sooner would dip below your ZAR 13,600 minimum balance."
+request_208,3040802.28,affordable_later,wait,2024-06-15:4413000,2024-06-15,none,"Wait until 2024-06-15, then pay IDR 4,413,000 in full. Only IDR 3,040,802.28 is safe today, and paying sooner would dip below your IDR 10,470,700 minimum balance."
+request_209,1660.21,not_affordable,not_recommended,none,,none,"Do not proceed with the ZAR 56,914 request by 2025-11-25. Although ZAR 1,660.21 is safe today, no eligible plan completes the full amount while protecting the ZAR 18,400 minimum over 90 days."
+request_210,989.08,affordable_with_plan,partial_payment,2026-04-06:989.08|2026-04-15:370.94,2026-04-15,none,"Pay USD 989.08 today and the remaining USD 370.94 on 2026-04-15. This completes the full USD 1,360.02 request by 2026-06-23 while keeping at least USD 2,000 available."
+request_211,252.02,affordable_later,wait,2024-11-15:1788.6,2024-11-15,none,"Wait until 2024-11-15, then pay EUR 1,788.60 in full. Only EUR 252.02 is safe today, and paying sooner would dip below your EUR 1,500 minimum balance."
+request_212,5554894.6,not_affordable,not_recommended,none,,none,"Do not proceed with the IDR 71,934,000 request by 2025-02-28. Although IDR 5,554,894.60 is safe today, no eligible plan completes the full amount while protecting the IDR 29,579,800 minimum over 90 days."
+request_213,2375.38,not_affordable,not_recommended,none,,none,"Do not proceed with the USD 3,362.40 request by 2026-03-22. Although USD 2,375.38 is safe today, no eligible plan completes the full amount while protecting the USD 2,100 minimum over 90 days."
+request_214,41878.68,affordable_with_plan,partial_payment,2024-12-04:41878.68|2024-12-15:27871.32,2024-12-15,none,"Pay INR 41,878.68 today and the remaining INR 27,871.32 on 2024-12-15. This completes the full INR 69,750 request by 2025-01-28 while keeping at least INR 174,900 available."
+request_215,26913.54,not_affordable,not_recommended,none,,none,"Do not proceed with the ZAR 29,986 request by 2025-07-10. Although ZAR 26,913.54 is safe today, no eligible plan completes the full amount while protecting the ZAR 15,700 minimum over 90 days."
+request_216,483.1,not_affordable,not_recommended,none,,none,"Do not proceed with the USD 3,332.40 request by 2026-09-15. Although USD 483.10 is safe today, no eligible plan completes the full amount while protecting the USD 1,800 minimum over 90 days."
+request_217,19583.4,affordable_with_plan,installments,2024-03-19:12889.07|2024-04-19:12889.07|2024-05-20:12889.07,2024-05-15,none,"Use 3 installments of ZAR 12,889.07 starting 2024-03-19 (total ZAR 38,667.21). Only ZAR 19,583.40 is safe upfront today, and this plan protects your ZAR 26,800 minimum."
+request_218,24611852.52,affordable_with_plan,installments,2025-08-07:21195893.33|2025-09-04:21195893.33|2025-10-02:21195893.33,2025-09-15,none,"Use 3 installments of IDR 21,195,893.33 starting 2025-08-07 (total IDR 63,587,679.99). Only IDR 24,611,852.52 is safe upfront today, and this plan protects your IDR 34,477,200 minimum."
+request_219,0,not_affordable,not_recommended,none,,none,"Do not make this EUR 1,673.10 payment by 2026-06-13. None of the available options keeps your EUR 1,100 minimum balance protected over the next 90 days."
+request_220,72.35,not_affordable,not_recommended,none,,none,"Do not proceed with the EUR 3,118.50 request by 2024-07-03. Although EUR 72.35 is safe today, no eligible plan completes the full amount while protecting the EUR 1,100 minimum over 90 days."
+request_221,109800,affordable_now,full_payment,2025-11-03:109800,2025-11-03,none,"Pay INR 109,800 today. This keeps your balance at or above INR 104,303.85 (minimum required: INR 81,500) over the next 90 days."
+request_222,34078,affordable_now,full_payment,2026-01-05:34078,2026-01-05,none,"Pay ZAR 34,078 today. This keeps your balance at or above ZAR 78,597.07 (minimum required: ZAR 27,300) over the next 90 days."
+request_223,898.7,affordable_now,full_payment,2024-09-07:898.7,2024-09-07,none,Pay EUR 898.70 today. This keeps your balance at or above EUR 997.42 (minimum required: EUR 800) over the next 90 days.
+request_224,10327000,affordable_with_plan,installments,2025-02-04:5370040|2025-03-04:5370040,2025-02-04,none,"Use 2 installments of IDR 5,370,040 starting 2025-02-04 (total IDR 10,740,080). This matches your preferred payment methods and keeps your IDR 22,187,600 minimum protected."
+request_225,9590423.21,affordable_with_plan,installments,2026-07-20:7647120|2026-08-19:7647120|2026-09-18:7647120,2026-09-15,none,"Use 3 installments of IDR 7,647,120 starting 2026-07-20 (total IDR 22,941,360). Only IDR 9,590,423.21 is safe upfront today, and this plan protects your IDR 17,670,700 minimum."
+request_226,157000,affordable_now,full_payment,2024-12-03:157000,2024-12-03,none,"Pay INR 157,000 today. This keeps your balance at or above INR 237,293.49 (minimum required: INR 209,400) over the next 90 days."
+request_227,7567.27,not_affordable,not_recommended,none,,none,"Do not proceed with the INR 259,700 request by 2025-06-20. Although INR 7,567.27 is safe today, no eligible plan completes the full amount while protecting the INR 62,900 minimum over 90 days."
+request_228,1601201.62,not_affordable,not_recommended,none,,none,"Do not proceed with the IDR 63,327,000 request by 2026-04-30. Although IDR 1,601,201.62 is safe today, no eligible plan completes the full amount while protecting the IDR 26,191,200 minimum over 90 days."
+request_229,506.93,affordable_with_plan,installments,2024-03-18:529.29|2024-04-18:529.29|2024-05-19:529.29,2024-05-15,none,"Use 3 installments of EUR 529.29 starting 2024-03-18 (total EUR 1,587.87). Only EUR 506.93 is safe upfront today, and this plan protects your EUR 1,000 minimum."
+request_230,3537.6,affordable_now,full_payment,2025-08-06:3537.6,2025-08-06,none,"Pay EUR 3,537.60 today. This keeps your balance at or above EUR 2,513.70 (minimum required: EUR 2,000) over the next 90 days."
+request_231,30601.1,affordable_with_plan,installments,2026-01-06:12378.08|2026-02-05:12378.08|2026-03-07:12378.08,2026-02-15,stop:event_21224,"After you stop Streaming subscription (event_21224), use 3 installments of ZAR 12,378.08 starting 2026-01-06 (total ZAR 37,134.24). Only ZAR 30,601.10 is safe upfront today, and this plan protects your ZAR 24,300 minimum."
+request_232,631.96,not_affordable,not_recommended,none,,none,"Do not proceed with the EUR 1,970.10 request by 2024-08-15. Although EUR 631.96 is safe today, no eligible plan completes the full amount while protecting the EUR 2,400 minimum over 90 days."
+request_233,0,not_affordable,not_recommended,none,,none,"Do not make this IDR 6,241,000 payment by 2025-12-17. None of the available options keeps your IDR 10,365,700 minimum balance protected over the next 90 days."
+request_234,183.19,affordable_later,wait,2026-09-15:1213.3,2026-09-15,none,"Wait until 2026-09-15, then pay EUR 1,213.30 in full. Only EUR 183.19 is safe today, and paying sooner would dip below your EUR 700 minimum balance."
+request_235,967.2,affordable_now,full_payment,2024-09-06:967.2,2024-09-06,none,Pay USD 967.20 today. This keeps your balance at or above USD 820.61 (minimum required: USD 700) over the next 90 days.
+request_236,5830036.96,not_affordable,not_recommended,none,,none,"Do not proceed with the IDR 52,383,000 request by 2025-02-23. Although IDR 5,830,036.96 is safe today, no eligible plan completes the full amount while protecting the IDR 16,768,600 minimum over 90 days."
+request_237,22228678.78,affordable_with_plan,full_payment,2026-04-05:23826000,,reduce_to:event_21813:548720,"After you reduce Clothing and household items (event_21813) to IDR 548,720, pay IDR 23,826,000 today. Without optional spending changes only IDR 22,228,678.78 is safe today, but this plan keeps the IDR 22,431,500 minimum protected over 90 days."
+request_238,663.6,affordable_with_plan,installments,2024-12-07:230.05|2025-01-07:230.05|2025-02-07:230.05,2024-12-07,none,Use 3 installments of USD 230.05 starting 2024-12-07 (total USD 690.15). This matches your preferred payment methods and keeps your USD 700 minimum protected.
+request_239,642,affordable_now,full_payment,2025-05-04:642,2025-05-04,none,Pay USD 642 today. This keeps your balance at or above USD 654.44 (minimum required: USD 600) over the next 90 days.
+request_240,13746.71,not_affordable,not_recommended,none,,none,"Do not proceed with the INR 101,200 request by 2026-03-20. Although INR 13,746.71 is safe today, no eligible plan completes the full amount while protecting the INR 52,800 minimum over 90 days."
+request_241,21052000,affordable_with_plan,installments,2024-03-17:7298026.67|2024-04-17:7298026.67|2024-05-18:7298026.67,2024-03-03,none,"Use 3 installments of IDR 7,298,026.67 starting 2024-03-17 (total IDR 21,894,080.01). This matches your preferred payment methods and keeps your IDR 19,252,000 minimum protected."
+request_242,0,not_affordable,not_recommended,none,,none,"Do not make this EUR 1,966.80 payment by 2025-08-25. None of the available options keeps your EUR 600 minimum balance protected over the next 90 days."
+request_243,17468,affordable_now,full_payment,2026-07-07:17468,2026-07-07,none,"Pay ZAR 17,468 today. This keeps your balance at or above ZAR 24,318.54 (minimum required: ZAR 19,900) over the next 90 days."
+request_244,49918,affordable_now,full_payment,2024-06-04:49918,2024-06-04,none,"Pay ZAR 49,918 today. This keeps your balance at or above ZAR 59,789.03 (minimum required: ZAR 45,900) over the next 90 days."
+request_245,24005.91,affordable_later,wait,2026-01-15:128500,2026-01-15,none,"Wait until 2026-01-15, then pay INR 128,500 in full. Only INR 24,005.91 is safe today, and paying sooner would dip below your INR 94,600 minimum balance."
+request_246,64086,affordable_with_plan,installments,2026-04-03:22216.48|2026-05-03:22216.48|2026-06-02:22216.48,2026-04-03,none,"Use 3 installments of ZAR 22,216.48 starting 2026-04-03 (total ZAR 66,649.44). This matches your preferred payment methods and keeps your ZAR 39,300 minimum protected."
+request_247,1059.3,affordable_now,full_payment,2024-09-05:1059.3,2024-09-05,none,"Pay EUR 1,059.30 today. This keeps your balance at or above EUR 1,344.02 (minimum required: EUR 1,300) over the next 90 days."
+request_248,937.88,affordable_with_plan,partial_payment,2025-02-07:937.88|2025-04-15:1027.72,2025-04-15,none,"Pay USD 937.88 today and the remaining USD 1,027.72 on 2025-04-15. This completes the full USD 1,965.60 request by 2025-04-28 while keeping at least USD 1,300 available."
+request_249,126.52,affordable_later,wait,2026-03-15:643.2,2026-03-15,none,"Wait until 2026-03-15, then pay USD 643.20 in full. Only USD 126.52 is safe today, and paying sooner would dip below your USD 600 minimum balance."
+request_250,15440.17,not_affordable,not_recommended,none,,none,"Do not proceed with the ZAR 124,278 request by 2025-01-18. Although ZAR 15,440.17 is safe today, no eligible plan completes the full amount while protecting the ZAR 35,300 minimum over 90 days."
+request_251,79.83,not_affordable,not_recommended,none,,none,"Do not proceed with the EUR 1,513.60 request by 2025-06-06. Although EUR 79.83 is safe today, no eligible plan completes the full amount while protecting the EUR 1,300 minimum over 90 days."
+request_252,3988819.51,affordable_later,wait,2026-09-15:28082000,2026-09-15,none,"Wait until 2026-09-15, then pay IDR 28,082,000 in full. Only IDR 3,988,819.51 is safe today, and paying sooner would dip below your IDR 15,152,200 minimum balance."
+request_253,1370.82,affordable_with_plan,installments,2024-03-21:984.6|2024-04-21:984.6|2024-05-22:984.6,2024-05-15,none,"Use 3 installments of EUR 984.60 starting 2024-03-21 (total EUR 2,953.80). Only EUR 1,370.82 is safe upfront today, and this plan protects your EUR 2,300 minimum."
+request_254,637.23,affordable_later,wait,2025-10-15:3535.2,2025-10-15,none,"Wait until 2025-10-15, then pay USD 3,535.20 in full. Only USD 637.23 is safe today, and paying sooner would dip below your USD 2,500 minimum balance."
+request_255,750746.06,not_affordable,not_recommended,none,,none,"Do not proceed with the IDR 3,345,000 request by 2026-06-15. Although IDR 750,746.06 is safe today, no eligible plan completes the full amount while protecting the IDR 9,813,900 minimum over 90 days."
+request_256,152799.25,affordable_with_plan,installments,2024-06-10:75816|2024-07-11:75816|2024-08-11:75816,2024-07-15,none,"Use 3 installments of INR 75,816 starting 2024-06-10 (total INR 227,448). Only INR 152,799.25 is safe upfront today, and this plan protects your INR 168,600 minimum."
+request_257,317.96,affordable_later,wait,2026-01-15:1352.4,2026-01-15,none,"Wait until 2026-01-15, then pay USD 1,352.40 in full. Only USD 317.96 is safe today, and paying sooner would dip below your USD 1,600 minimum balance."
+request_258,1113.6,affordable_now,full_payment,2026-01-07:1113.6,2026-01-07,none,"Pay USD 1,113.60 today. This keeps your balance at or above USD 562.08 (minimum required: USD 500) over the next 90 days."
+request_259,253.01,affordable_later,wait,2024-11-15:935,2024-11-15,none,"Wait until 2024-11-15, then pay EUR 935 in full. Only EUR 253.01 is safe today, and paying sooner would dip below your EUR 600 minimum balance."
+request_260,7565639.94,not_affordable,not_recommended,none,,none,"Do not proceed with the IDR 52,079,000 request by 2025-04-18. Although IDR 7,565,639.94 is safe today, no eligible plan completes the full amount while protecting the IDR 20,727,700 minimum over 90 days."
+request_261,1830.4,affordable_now,full_payment,2026-07-03:1830.4,2026-07-03,none,"Pay EUR 1,830.40 today. This keeps your balance at or above EUR 1,843.89 (minimum required: EUR 1,500) over the next 90 days."
+request_262,9236000,affordable_now,full_payment,2024-12-05:9236000,2024-12-05,none,"Pay IDR 9,236,000 today. This keeps your balance at or above IDR 32,929,238.72 (minimum required: IDR 31,018,500) over the next 90 days."
+request_263,5805.05,not_affordable,not_recommended,none,,none,"Do not proceed with the ZAR 51,546 request by 2025-06-15. Although ZAR 5,805.05 is safe today, no eligible plan completes the full amount while protecting the ZAR 24,100 minimum over 90 days."
+request_264,23492.16,affordable_later,wait,2026-06-15:111300,2026-06-15,none,"Wait until 2026-06-15, then pay INR 111,300 in full. Only INR 23,492.16 is safe today, and paying sooner would dip below your INR 59,500 minimum balance."
+request_265,0,not_affordable,not_recommended,none,,none,"Do not make this INR 45,970 payment by 2024-03-21. None of the available options keeps your INR 189,700 minimum balance protected over the next 90 days."
+request_266,770.25,affordable_with_plan,installments,2025-08-03:324.13|2025-08-31:324.13|2025-09-28:324.13,2025-09-15,none,"Use 3 installments of EUR 324.13 starting 2025-08-03 (total EUR 972.39). Only EUR 770.25 is safe upfront today, and this plan protects your EUR 900 minimum."
+request_267,1641.71,affordable_with_plan,installments,2026-01-08:667.33|2026-02-07:667.33|2026-03-09:667.33,2026-02-15,stop:event_24573,"After you stop Family streaming plan (event_24573), use 3 installments of EUR 667.33 starting 2026-01-08 (total EUR 2,001.99). Only EUR 1,641.71 is safe upfront today, and this plan protects your EUR 1,500 minimum."
+request_268,1041.5,affordable_with_plan,installments,2024-06-14:841.22|2024-07-15:841.22|2024-08-15:841.22,2024-07-15,none,"Use 3 installments of EUR 841.22 starting 2024-06-14 (total EUR 2,523.66). Only EUR 1,041.50 is safe upfront today, and this plan protects your EUR 1,400 minimum."
+request_269,0,not_affordable,not_recommended,none,,none,"Do not make this ZAR 15,490 payment by 2026-01-02. None of the available options keeps your ZAR 23,100 minimum balance protected over the next 90 days."
+request_270,96.77,not_affordable,not_recommended,none,,none,"Do not proceed with the USD 3,028.80 request by 2026-08-30. Although USD 96.77 is safe today, no eligible plan completes the full amount while protecting the USD 1,400 minimum over 90 days."
+request_271,13812.38,affordable_later,wait,2024-11-15:91300,2024-11-15,none,"Wait until 2024-11-15, then pay INR 91,300 in full. Only INR 13,812.38 is safe today, and paying sooner would dip below your INR 58,200 minimum balance."
+request_272,5415269.1,affordable_with_plan,installments,2025-02-12:4709466.67|2025-03-12:4709466.67|2025-04-09:4709466.67,2025-03-15,none,"Use 3 installments of IDR 4,709,466.67 starting 2025-02-12 (total IDR 14,128,400.01). Only IDR 5,415,269.10 is safe upfront today, and this plan protects your IDR 7,508,600 minimum."
+request_273,9628167.38,affordable_with_plan,partial_payment,2026-04-07:9628167.38|2026-04-15:6232832.62,2026-04-15,none,"Pay IDR 9,628,167.38 today and the remaining IDR 6,232,832.62 on 2026-04-15. This completes the full IDR 15,861,000 request by 2026-06-15 while keeping at least IDR 18,774,600 available."
+request_274,2131.94,affordable_with_plan,installments,2024-12-04:940.75|2025-01-04:940.75|2025-02-04:940.75,2025-01-15,stop:event_25180,"After you stop Video streaming plan (event_25180), use 3 installments of EUR 940.75 starting 2024-12-04 (total EUR 2,822.25). Only EUR 2,131.94 is safe upfront today, and this plan protects your EUR 1,800 minimum."
+request_275,15884000,affordable_now,full_payment,2025-05-06:15884000,2025-05-06,none,"Pay IDR 15,884,000 today. This keeps your balance at or above IDR 14,294,398.75 (minimum required: IDR 12,760,100) over the next 90 days."

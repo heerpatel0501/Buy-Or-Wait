@@ -4,3 +4,7 @@ pillow
 streamlit
 python-dotenv
 argon2-cffi
+plotly
+reportlab
+python-docx
+pytest

@@ -1,7 +1,12 @@
 from dataclasses import dataclass, field
 from typing import List, Optional, Dict, Any
 from decimal import Decimal
-from datetime import date, datetime
+from datetime import date, datetime, timezone
+
+
+def utc_now_iso() -> str:
+    return datetime.now(timezone.utc).isoformat()
+
 
 @dataclass
 class Provenance:
@@ -16,6 +21,7 @@ class Provenance:
     original_currency: Optional[str] = None
     target_currency: Optional[str] = None
 
+
 @dataclass
 class FinancialProfile:
     user_id: str
@@ -28,6 +34,7 @@ class FinancialProfile:
     expense_categories_user_is_willing_to_stop: List[str]
     payment_methods_user_will_consider: List[str]
     max_installment_months: Optional[int]
+
 
 @dataclass
 class FinancialEvent:
@@ -45,8 +52,10 @@ class FinancialEvent:
     linked_event_id: Optional[str]
     flexibility: str
     minimum_allowed_amount: Optional[Decimal]
-    provenance: Provenance = field(default_factory=lambda: Provenance("csv", datetime.utcnow().isoformat()))
-    
+    provenance: Provenance = field(default_factory=lambda: Provenance("csv", utc_now_iso()))
+    has_blank_amount: bool = False
+
+
 @dataclass
 class PaymentOption:
     payment_option_id: str
@@ -56,6 +65,7 @@ class PaymentOption:
     first_payment_date: date
     payment_frequency_days: Optional[int]
     total_payable_amount: Decimal
+
 
 @dataclass
 class Request:
@@ -68,6 +78,7 @@ class Request:
     allows_partial_payment: bool
     request_text: str
 
+
 @dataclass
 class ExtractedFact:
     related_event_id: Optional[str]
@@ -76,3 +87,11 @@ class ExtractedFact:
     date: Optional[date]
     evidence: str
     provenance: Provenance
+    action: Optional[str] = None
+    currency: Optional[str] = None
+    category: Optional[str] = None
+    direction: Optional[str] = None
+    description: Optional[str] = None
+    percentage_change: Optional[Decimal] = None
+    is_recurring: Optional[bool] = None
+    source_id: Optional[str] = None
