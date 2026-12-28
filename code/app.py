@@ -962,52 +962,599 @@ def build_unified_transactions(events_df: pd.DataFrame, custom_txns: list, base_
 
 
 # ---------------------------------------------------------
-# LOGIN SCREEN (clean, native, theme-aware)
+# LANDING PAGE (FRONT PAGE) & LOGIN PAGE (Sage Emerald)
 # ---------------------------------------------------------
+def _brand_bars_svg(bar_color: str = "#0E6B5D", accent: str = "#34D399", size: int = 28) -> str:
+    return (
+        f'<svg width="{size}" height="{size}" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">'
+        f'<rect x="3" y="21" width="5" height="8" rx="2" fill="{accent}"/>'
+        f'<rect x="10.5" y="15" width="5" height="14" rx="2" fill="{bar_color}"/>'
+        f'<rect x="18" y="9" width="5" height="20" rx="2" fill="{bar_color}"/>'
+        f'<rect x="25.5" y="4" width="5" height="25" rx="2" fill="{accent}"/>'
+        f'</svg>'
+    )
+
+
+def _inject_public_page_css():
+    st.html(
+        """
+        <style>
+        /* Clean full-bleed public shell (no default >> sidebar chrome) */
+        [data-testid="stSidebar"],
+        [data-testid="stExpandSidebarButton"],
+        [data-testid="stSidebarCollapsedControl"],
+        button[kind="headerNoPadding"][data-testid="stBaseButton-headerNoPadding"] {
+            display: none !important;
+        }
+        [data-testid="stHeader"] {
+            background: transparent !important;
+        }
+        .stApp {
+            background: radial-gradient(circle at 78% 26%, #E2F3EC 0%, #F1F8F5 38%, #F6FAF8 100%) !important;
+        }
+        [data-testid="stMainBlockContainer"] {
+            max-width: 1180px !important;
+            padding-top: 1.4rem !important;
+            padding-bottom: 3rem !important;
+            margin: 0 auto !important;
+        }
+
+        /* Navbar */
+        .sp-pub-nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 8px 4px 14px 4px;
+        }
+        .sp-pub-brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.45rem;
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            color: #0B2E29;
+        }
+        .sp-pub-links {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+        .sp-pub-links a {
+            color: #1F3D37 !important;
+            text-decoration: none !important;
+            font-size: 0.92rem;
+            font-weight: 600;
+        }
+        .sp-pub-links a:hover {
+            color: #0E6B5D !important;
+        }
+
+        /* Pill buttons */
+        .st-key-land_try_top button,
+        .st-key-land_try_hero button {
+            background: linear-gradient(135deg, #0B4A40, #0F6B5D) !important;
+            color: #FFFFFF !important;
+            border: none !important;
+            border-radius: 999px !important;
+            font-weight: 700 !important;
+            padding: 0.62rem 1.35rem !important;
+            box-shadow: 0 8px 20px rgba(11, 74, 64, 0.22) !important;
+        }
+        .st-key-land_try_top button:hover,
+        .st-key-land_try_hero button:hover {
+            background: linear-gradient(135deg, #083931, #0C5A4E) !important;
+            transform: translateY(-1px);
+        }
+        .sp-outline-cta {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.60rem 1.35rem;
+            border-radius: 999px;
+            border: 1.5px solid #0E4D43;
+            color: #0E4D43 !important;
+            font-weight: 700;
+            font-size: 0.92rem;
+            text-decoration: none !important;
+            background: rgba(255,255,255,0.72);
+            height: 44px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        .sp-outline-cta:hover {
+            background: #E4F3EE;
+        }
+
+        /* Hero typography */
+        .sp-hero-h1 {
+            font-size: 3.15rem;
+            line-height: 1.08;
+            font-weight: 800;
+            letter-spacing: -0.04em;
+            color: #082F29;
+            margin: 18px 0 14px 0;
+        }
+        .sp-hero-p {
+            font-size: 1.12rem;
+            line-height: 1.55;
+            color: #36524C;
+            max-width: 470px;
+            margin-bottom: 24px;
+        }
+        .sp-trust-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 22px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #264A42;
+        }
+        .sp-trust-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        /* Laptop Dashboard Preview Mockup */
+        .sp-stage {
+            position: relative;
+            padding: 28px 18px 22px 18px;
+            min-height: 360px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .sp-halo {
+            position: absolute;
+            width: 330px;
+            height: 330px;
+            border-radius: 999px;
+            background: radial-gradient(circle, rgba(16, 130, 108, 0.20) 0%, rgba(16, 130, 108, 0.04) 68%, transparent 100%);
+            top: 8px;
+            right: 40px;
+        }
+        .sp-laptop {
+            position: relative;
+            width: 100%;
+            max-width: 430px;
+            z-index: 2;
+        }
+        .sp-laptop-screen {
+            background: #FFFFFF;
+            border: 8px solid #162321;
+            border-radius: 14px 14px 6px 6px;
+            padding: 12px;
+            box-shadow: 0 22px 48px rgba(10, 48, 41, 0.20);
+        }
+        .sp-mock-grid {
+            display: grid;
+            grid-template-columns: 74px 1fr;
+            gap: 8px;
+        }
+        .sp-mock-rail {
+            background: #EFF5F2;
+            border-radius: 8px;
+            padding: 8px 6px;
+        }
+        .sp-mock-dot { height: 7px; border-radius: 4px; background: #CBE0D9; margin-bottom: 7px; }
+        .sp-mock-dot.act { background: #0E6B5D; width: 85%; }
+        .sp-mock-top {
+            background: linear-gradient(135deg, #174943, #1F5C53);
+            color: #FFF;
+            border-radius: 8px;
+            padding: 9px 10px;
+            margin-bottom: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .sp-mock-bars {
+            display: flex;
+            align-items: flex-end;
+            gap: 5px;
+            height: 62px;
+            padding: 8px;
+            border: 1px solid #E6EEEC;
+            border-radius: 8px;
+            background: #FAFCFB;
+        }
+        .sp-mb { flex: 1; border-radius: 3px 3px 0 0; }
+        .sp-laptop-base {
+            height: 12px;
+            width: 112%;
+            margin-left: -6%;
+            background: linear-gradient(180deg, #DDE5E2 0%, #B8C7C1 100%);
+            border-radius: 0 0 12px 12px;
+            box-shadow: 0 10px 24px rgba(10, 48, 41, 0.14);
+        }
+        .sp-float-card {
+            position: absolute;
+            z-index: 3;
+            background: #FFFFFF;
+            border: 1px solid #E2ECE8;
+            border-radius: 14px;
+            padding: 10px 14px;
+            box-shadow: 0 14px 30px rgba(10, 48, 41, 0.14);
+            font-size: 0.80rem;
+            color: #0B2E29;
+            font-weight: 700;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .sp-float-tr { top: 8px; right: -4px; }
+        .sp-float-br { bottom: 26px; right: -8px; flex-direction: row; align-items: center; gap: 10px; padding: 12px 16px; }
+        .sp-fc-row { display: flex; align-items: center; gap: 7px; font-weight: 700; }
+        .sp-fc-ico {
+            width: 24px; height: 24px; border-radius: 99px;
+            background: #E1F2ED; color: #0E6B5D;
+            display: inline-flex; align-items: center; justify-content: center; font-size: 0.78rem;
+        }
+
+        /* 4-Feature Bottom Strip */
+        .sp-feature-strip {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 12px;
+            background: rgba(255, 255, 255, 0.90);
+            border: 1px solid #E2ECE8;
+            border-radius: 18px;
+            padding: 18px 22px;
+            box-shadow: 0 10px 28px rgba(11, 46, 41, 0.06);
+            margin-top: 26px;
+        }
+        .sp-fs-item {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            font-weight: 700;
+            font-size: 0.92rem;
+            color: #0B2E29;
+            border-right: 1px solid #E7EFEC;
+        }
+        .sp-fs-item:last-child { border-right: none; }
+        .sp-fs-badge {
+            width: 34px; height: 34px; border-radius: 10px;
+            background: #E1F2ED; color: #0E6B5D;
+            display: inline-flex; align-items: center; justify-content: center;
+            font-size: 1rem;
+        }
+
+        /* Lower sections */
+        .sp-sec {
+            margin-top: 48px;
+            padding-top: 12px;
+        }
+        .sp-sec-kicker {
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #0E6B5D;
+        }
+        .sp-sec-title {
+            font-size: 1.75rem;
+            font-weight: 800;
+            color: #082F29;
+            letter-spacing: -0.025em;
+            margin: 4px 0 18px 0;
+        }
+        .sp-info-card {
+            background: #FFFFFF;
+            border: 1px solid #E2ECE8;
+            border-radius: 16px;
+            padding: 20px;
+            height: 100%;
+            box-shadow: 0 4px 14px rgba(11, 46, 41, 0.04);
+        }
+        .sp-info-card h4 { margin: 0 0 6px 0; color: #082F29; font-size: 1rem; font-weight: 800; }
+        .sp-info-card p { margin: 0; color: #4A635D; font-size: 0.88rem; line-height: 1.5; }
+
+        /* Login Split-Pane Card */
+        .sp-login-left {
+            background: linear-gradient(155deg, #05332C 0%, #0B5548 55%, #0F6E5D 100%);
+            border-radius: 22px;
+            padding: 38px 34px 28px 34px;
+            color: #FFFFFF;
+            min-height: 510px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 22px 48px rgba(5, 51, 44, 0.24);
+        }
+        .sp-login-brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.65rem;
+            font-weight: 800;
+            color: #FFFFFF;
+            letter-spacing: -0.02em;
+        }
+        .sp-login-headline {
+            font-size: 2rem;
+            font-weight: 800;
+            line-height: 1.18;
+            margin: 26px 0 12px 0;
+            color: #FFFFFF;
+        }
+        .sp-login-sub {
+            font-size: 0.96rem;
+            color: rgba(255,255,255,0.82);
+            line-height: 1.5;
+        }
+        .sp-login-bars {
+            margin-top: 26px;
+            opacity: 0.95;
+        }
+        div[data-testid="stVerticalBlockBorderWrapper"] {
+            background: #FFFFFF !important;
+            border: 1px solid #E2ECE8 !important;
+            border-radius: 22px !important;
+            box-shadow: 0 16px 40px rgba(10, 48, 41, 0.08) !important;
+        }
+        .st-key-login_form button[type="submit"],
+        div[data-testid="stFormSubmitButton"] button {
+            background: linear-gradient(135deg, #0B5548, #0F766E) !important;
+            color: #FFFFFF !important;
+            border: none !important;
+            border-radius: 12px !important;
+            font-weight: 700 !important;
+            min-height: 44px !important;
+        }
+        .st-key-login_form button[type="submit"]:hover,
+        div[data-testid="stFormSubmitButton"] button:hover {
+            background: linear-gradient(135deg, #084339, #0C625B) !important;
+        }
+        </style>
+        """
+    )
+
+
+def landing_ui():
+    _inject_public_page_css()
+
+    # ---- TOP NAVBAR ----
+    n_brand, n_links, n_cta = st.columns([1.4, 3.0, 1.0], vertical_alignment="center")
+    with n_brand:
+        st.html(f'<div class="sp-pub-brand">{_brand_bars_svg("#0E6B5D", "#34D399", 28)}<span>SafePay</span></div>')
+    with n_links:
+        st.html(
+            '<div class="sp-pub-links" style="justify-content:center;">'
+            '<a href="#features">Features</a>'
+            '<a href="#how-it-works">How It Works</a>'
+            '<a href="#testimonials">Testimonials</a>'
+            '<a href="#faq">FAQ</a>'
+            '</div>'
+        )
+    with n_cta:
+        if st.button("Try Demo →", key="land_try_top", width="stretch"):
+            st.session_state["auth_view"] = "login"
+            st.rerun()
+
+    st.space("small")
+
+    # ---- HERO SECTION ----
+    h_left, h_right = st.columns([1.1, 1.15], gap="large", vertical_alignment="center")
+    with h_left:
+        st.html(
+            """
+            <div class="sp-hero-h1">Make every<br>financial decision<br>count.</div>
+            <div class="sp-hero-p">
+                AI-powered personal finance platform that helps you plan, spend and save smarter — backed by a deterministic 90-day safety check.
+            </div>
+            """
+        )
+        c_try, c_learn, _ = st.columns([1.3, 1.25, 0.8], vertical_alignment="center")
+        with c_try:
+            if st.button("Try Live Demo →", key="land_try_hero", width="stretch"):
+                st.session_state["auth_view"] = "login"
+                st.rerun()
+        with c_learn:
+            st.html('<a class="sp-outline-cta" href="#features">Learn More ↓</a>')
+
+        st.html(
+            """
+            <div class="sp-trust-row">
+                <span class="sp-trust-item">🔒 Secure &amp; Private</span>
+                <span class="sp-trust-item">✨ AI-Powered</span>
+                <span class="sp-trust-item">🛡️ 90-Day Verified</span>
+            </div>
+            """
+        )
+
+    with h_right:
+        st.html(
+            """
+            <div class="sp-stage">
+                <div class="sp-halo"></div>
+                <div class="sp-float-card sp-float-tr">
+                    <div class="sp-fc-row"><span class="sp-fc-ico">⇄</span><span>Buy or Wait?</span></div>
+                    <div class="sp-fc-row"><span class="sp-fc-ico">✓</span><span>Get Safe Advice</span></div>
+                </div>
+                <div class="sp-laptop">
+                    <div class="sp-laptop-screen">
+                        <div class="sp-mock-grid">
+                            <div class="sp-mock-rail">
+                                <div class="sp-mock-dot act"></div>
+                                <div class="sp-mock-dot"></div>
+                                <div class="sp-mock-dot"></div>
+                                <div class="sp-mock-dot"></div>
+                                <div class="sp-mock-dot"></div>
+                            </div>
+                            <div>
+                                <div class="sp-mock-top">
+                                    <div>
+                                        <div style="font-size:0.60rem;opacity:0.75;">Available balance</div>
+                                        <div style="font-size:1.05rem;font-weight:800;">$12,480</div>
+                                    </div>
+                                    <span style="background:#34D399;color:#05332C;font-size:0.58rem;font-weight:800;padding:3px 7px;border-radius:99px;">SAFE</span>
+                                </div>
+                                <div class="sp-mock-bars">
+                                    <div class="sp-mb" style="height:46%;background:#136F63;"></div>
+                                    <div class="sp-mb" style="height:30%;background:#D97757;"></div>
+                                    <div class="sp-mb" style="height:68%;background:#136F63;"></div>
+                                    <div class="sp-mb" style="height:40%;background:#D97757;"></div>
+                                    <div class="sp-mb" style="height:82%;background:#136F63;"></div>
+                                    <div class="sp-mb" style="height:50%;background:#D97757;"></div>
+                                    <div class="sp-mb" style="height:95%;background:#0F766E;"></div>
+                                </div>
+                                <div style="display:flex;gap:6px;margin-top:8px;">
+                                    <div style="flex:1;height:20px;border-radius:5px;background:#E1F2ED;"></div>
+                                    <div style="flex:1;height:20px;border-radius:5px;background:#FDEEE9;"></div>
+                                    <div style="flex:1;height:20px;border-radius:5px;background:#EAF1F7;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sp-laptop-base"></div>
+                </div>
+                <div class="sp-float-card sp-float-br">
+                    <span class="sp-fc-ico" style="width:34px;height:34px;font-size:1rem;">🎯</span>
+                    <div>
+                        <div style="font-size:0.86rem;color:#082F29;font-weight:800;">Reach Your Goals</div>
+                        <div style="font-size:0.70rem;color:#52706A;font-weight:600;">Thailand Trip · 70% saved</div>
+                    </div>
+                </div>
+            </div>
+            """
+        )
+
+    # ---- 4-FEATURE STRIP ----
+    st.html(
+        """
+        <div class="sp-feature-strip" id="features">
+            <div class="sp-fs-item"><span class="sp-fs-badge">📊</span>Smart Decisions</div>
+            <div class="sp-fs-item"><span class="sp-fs-badge">💳</span>Budget Control</div>
+            <div class="sp-fs-item"><span class="sp-fs-badge">🎯</span>Savings Goals</div>
+            <div class="sp-fs-item"><span class="sp-fs-badge">📈</span>Financial Freedom</div>
+        </div>
+        """
+    )
+
+    # ---- FEATURES / HOW IT WORKS ----
+    st.html('<div class="sp-sec" id="how-it-works"><div class="sp-sec-kicker">How it works</div><div class="sp-sec-title">Hybrid AI + deterministic safety in 3 steps</div></div>')
+    s1, s2, s3 = st.columns(3, gap="medium")
+    with s1:
+        st.html('<div class="sp-info-card"><h4>1. Read every clue</h4><p>SafePay scans messages (English &amp; Indonesian) and receipt images to extract salary changes, cancellations, and bills.</p></div>')
+    with s2:
+        st.html('<div class="sp-info-card"><h4>2. Simulate 90 days</h4><p>A pure Decimal engine projects recurring category expenses, confirmed income, and pending debits day by day.</p></div>')
+    with s3:
+        st.html('<div class="sp-info-card"><h4>3. Decide &amp; export</h4><p>See your exact safe-to-pay amount, best payment option, goal tracking, and download PDF, DOCX, or CSV reports.</p></div>')
+
+    # ---- TESTIMONIALS ----
+    st.html('<div class="sp-sec" id="testimonials"><div class="sp-sec-kicker">Why users trust SafePay</div><div class="sp-sec-title">Built for clarity, not guesswork</div></div>')
+    t1, t2, t3 = st.columns(3, gap="medium")
+    with t1:
+        st.html('<div class="sp-info-card"><h4>“No more overdraft surprises.”</h4><p>Knowing my exact safe-to-pay amount after rent, utilities, and pending bills made big purchases stress-free.</p></div>')
+    with t2:
+        st.html('<div class="sp-info-card"><h4>“Multi-currency just works.”</h4><p>Switching between USD, INR, and GBP updates every budget, chart, and export instantly.</p></div>')
+    with t3:
+        st.html('<div class="sp-info-card"><h4>“Love the goal tracking.”</h4><p>Tracking my Thailand Trip savings target with points and progress bars kept me consistent every month.</p></div>')
+
+    # ---- FAQ ----
+    st.html('<div class="sp-sec" id="faq"><div class="sp-sec-kicker">FAQ</div><div class="sp-sec-title">Quick answers</div></div>')
+    with st.expander("How is 'Safe to pay today' calculated?"):
+        st.write("SafePay runs an exact integer-cent binary search through a 90-day daily balance simulation to find the maximum upfront payment that keeps your balance above your minimum floor every single day.")
+    with st.expander("What demo credentials can I use?"):
+        st.write("Click **Try Demo →** and sign in with `user_01` or `user_26`, password `SafePay2026!`.")
+    with st.expander("Are my API keys or passwords exposed?"):
+        st.write("No. `GEMINI_API_KEY` stays server-side in `.env`, passwords use Argon2id hashing, and every request enforces strict per-user ownership checks.")
+
+
 def login_ui():
-    col_l, col_r = st.columns([1.05, 1.15], gap="large", vertical_alignment="center")
-    with col_l:
-        st.markdown("## :material/account_balance: SafePay")
-        st.caption("Buy or Wait? — AI-assisted deterministic financial decision dashboard")
-        st.space("small")
+    _inject_public_page_css()
 
-        with st.container(border=True):
-            st.subheader("Sign in")
-            with st.form("login_form"):
-                username = st.text_input("User ID", placeholder="e.g. user_01 or user_26")
-                password = st.text_input("Password", type="password", placeholder="Enter your password")
-                submitted = st.form_submit_button("Sign in", type="primary", width="stretch")
+    _, center, _ = st.columns([0.22, 1.56, 0.22])
+    with center:
+        if st.button("← Back to home", key="login_back_home", width="content"):
+            st.session_state["auth_view"] = "landing"
+            st.rerun()
 
-                if submitted:
-                    if username and password:
-                        uuid_val = authenticate(username, password)
-                        if uuid_val:
-                            st.session_state["authenticated_uuid"] = uuid_val
-                            st.session_state["dataset_user_id"] = username.strip()
-                            st.session_state["active_page"] = "Dashboard"
-                            st.rerun()
-                        else:
-                            st.error("Invalid User ID or password.", title="Authentication failed")
-                    else:
-                        st.error("Please enter both User ID and password.")
-
-            st.caption("Demo accounts: `user_01` or `user_26` — default password `SafePay2026!` (or `SAFEPAY_DEMO_PASSWORD`).")
-
-    with col_r:
-        with st.container(border=True):
-            st.markdown("### Your unified financial command center")
-            st.write(
-                "SafePay simulates your 90-day cash flow deterministically so you know exactly "
-                "how much is safe to spend today — plus goals, Google Pay–style history, stock-style "
-                "analytics, wallet points, and downloadable PDF/DOCX reports."
+        col_l, col_r = st.columns([0.96, 1.18], gap="medium", vertical_alignment="center")
+        with col_l:
+            st.html(
+                f"""
+                <div class="sp-login-left">
+                    <div>
+                        <div class="sp-login-brand">
+                            {_brand_bars_svg("#34D399", "#A7F3D0", 34)}
+                            <span>SafePay</span>
+                        </div>
+                        <div class="sp-login-headline">Your Personal<br>Finance Partner</div>
+                        <div class="sp-login-sub">Plan smarter. Spend wisely.<br>Achieve more.</div>
+                    </div>
+                    <div class="sp-login-bars">
+                        <svg width="100%" height="145" viewBox="0 0 320 145" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="bgWave" x1="0" y1="0" x2="320" y2="145" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#34D399" stop-opacity="0.38"/>
+                                    <stop offset="1" stop-color="#059669" stop-opacity="0.06"/>
+                                </linearGradient>
+                            </defs>
+                            <rect x="148" y="68" width="22" height="62" rx="4" fill="#34D399" fill-opacity="0.30"/>
+                            <rect x="182" y="46" width="22" height="84" rx="4" fill="#34D399" fill-opacity="0.48"/>
+                            <rect x="216" y="22" width="22" height="108" rx="4" fill="#6EE7B7" fill-opacity="0.65"/>
+                            <path d="M0 112 C70 72, 140 132, 220 96 C265 76, 295 88, 320 74 L320 145 L0 145 Z" fill="url(#bgWave)"/>
+                        </svg>
+                    </div>
+                </div>
+                """
             )
-            c1, c2 = st.columns(2)
-            with c1:
-                st.metric("90-Day Safety Check", "Verified", border=True)
-                st.metric("Savings Goals", "Track & Fund", border=True)
-            with c2:
-                st.metric("Market Analytics", "OHLC Charts", border=True)
-                st.metric("Report Exports", "PDF & DOCX", border=True)
+
+        with col_r:
+            with st.container(border=True):
+                st.markdown("## Welcome Back")
+                st.caption("Sign in to continue to your account")
+                st.space("small")
+
+                with st.form("login_form"):
+                    username = st.text_input("Email or User ID", placeholder="user_01 or user_01@safepay.local")
+                    password = st.text_input("Password", type="password", placeholder="Enter your password")
+                    opt_l, opt_r = st.columns([1.2, 1])
+                    with opt_l:
+                        st.checkbox("Remember me", value=True, key="login_remember")
+                    with opt_r:
+                        st.html('<div style="text-align:right;padding-top:8px;font-size:0.84rem;color:#0E6B5D;font-weight:600;">Demo: SafePay2026!</div>')
+                    submitted = st.form_submit_button("Sign In →", type="primary", width="stretch")
+
+                    if submitted:
+                        raw_user = (username or "").strip()
+                        if "@" in raw_user:
+                            raw_user = raw_user.split("@", 1)[0].strip()
+                        if raw_user and password:
+                            uuid_val = authenticate(raw_user, password)
+                            if uuid_val:
+                                st.session_state["authenticated_uuid"] = uuid_val
+                                st.session_state["dataset_user_id"] = raw_user
+                                st.session_state["active_page"] = "Dashboard"
+                                st.rerun()
+                            else:
+                                st.error("Invalid User ID or password.", title="Authentication failed")
+                        else:
+                            st.error("Please enter both User ID and password.")
+
+                st.html(
+                    '<div style="display:flex;align-items:center;gap:10px;margin:14px 0 10px 0;color:#647470;font-size:0.80rem;">'
+                    '<div style="flex:1;height:1px;background:#E2ECE8;"></div>'
+                    '<span>or continue with</span>'
+                    '<div style="flex:1;height:1px;background:#E2ECE8;"></div>'
+                    '</div>'
+                )
+                o1, o2 = st.columns(2, gap="small")
+                with o1:
+                    if st.button("Google", icon=":material/account_circle:", key="oauth_google", width="stretch"):
+                        st.info("Google OAuth is not configured in this local demo. Sign in with `user_01` or `user_26` and password `SafePay2026!`.")
+                with o2:
+                    if st.button("GitHub", icon=":material/code:", key="oauth_github", width="stretch"):
+                        st.info("GitHub OAuth is not configured in this local demo. Sign in with `user_01` or `user_26` and password `SafePay2026!`.")
+
+                st.caption("Demo accounts: `user_01` or `user_26` · Password: `SafePay2026!` (or `SAFEPAY_DEMO_PASSWORD`).")
 
 
 # ---------------------------------------------------------
@@ -1844,6 +2391,18 @@ def page_wallet(dataset_user_id: str, prof_row, events_df: pd.DataFrame, user_da
                 cat_df["label"] = cat_df["category"].str.replace("_", " ").str.title()
                 st.echarts_chart(
                     {
+                        "color": [
+                            "#001219",
+                            "#005F73",
+                            "#0A9396",
+                            "#94D2BD",
+                            "#E9D8A6",
+                            "#EE9B00",
+                            "#CA6702",
+                            "#BB3E03",
+                            "#AE2012",
+                            "#9B2226",
+                        ],
                         "tooltip": {
                             "trigger": "item",
                             "formatter": f"{{b}}: {sym}{{c}} ({{d}}%)",
@@ -1864,8 +2423,9 @@ def page_wallet(dataset_user_id: str, prof_row, events_df: pd.DataFrame, user_da
                                 "type": "pie",
                                 "center": ["34%", "50%"],
                                 "radius": ["48%", "76%"],
+                                "padAngle": 0,
                                 "avoidLabelOverlap": True,
-                                "itemStyle": {"borderRadius": 6, "borderWidth": 2, "borderColor": "transparent"},
+                                "itemStyle": {"borderRadius": 0, "borderWidth": 0},
                                 "encode": {"itemName": "label", "value": "amount"},
                                 "label": {
                                     "show": False,
@@ -2537,7 +3097,11 @@ def main_dashboard():
     dataset_user_id = st.session_state.get("dataset_user_id")
 
     if not uuid_val or not dataset_user_id:
-        login_ui()
+        st.session_state.setdefault("auth_view", "landing")
+        if st.session_state["auth_view"] == "login":
+            login_ui()
+        else:
+            landing_ui()
         return
 
     security_context = SecurityContext(uuid_val, dataset_user_id)
